@@ -10965,9 +10965,7 @@
         "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/gitopia/images/lore.svg"
       },
       "coingeckoId": "gitopia",
-      "categories": [
-        "dweb"
-      ],
+      "categories": [],
       "transferMethods": [
         {
           "name": "Osmosis IBC Transfer",
@@ -11004,9 +11002,15 @@
       "name": "Gitopia",
       "isAlloyed": false,
       "verified": true,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
       "disabled": false,
-      "preview": false
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
+      "preview": false,
+      "lastDowntimeDate": "2026-11-30T14:37:03.939Z"
     },
     {
       "chainName": "terra2",
@@ -17005,6 +17009,10 @@
       "unstable": true,
       "unstableReason": "market",
       "disabled": false,
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
       "preview": false,
       "listingDate": "2024-03-12T23:14:00.000Z",
       "lastDowntimeDate": "2026-10-11T15:14:42.948Z"
@@ -49478,9 +49486,10 @@
       "disabled": false,
       "haltDeposits": true,
       "depositHaltReason": "extended_unstable_market",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
       "preview": false,
-      "lastDowntimeDate": "2026-09-09T15:15:13.344Z",
-      "lastRecoveryDate": "2026-09-14T15:25:17.891Z"
+      "lastDowntimeDate": "2026-11-30T14:37:03.939Z"
     },
     {
       "chainName": "nomic",

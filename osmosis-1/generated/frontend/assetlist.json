@@ -1698,7 +1698,7 @@
           "name": "Osmosis IBC Transfer",
           "type": "ibc",
           "counterparty": {
-            "chainName": "irisnet",
+            "chainName": "irisnet1",
             "chainId": "irishub-1",
             "sourceDenom": "uiris",
             "port": "transfer",
@@ -1713,10 +1713,22 @@
       ],
       "counterparty": [
         {
-          "chainName": "irisnet",
+          "chainName": "irisnet1",
           "sourceDenom": "uiris",
           "chainType": "cosmos",
           "chainId": "irishub-1",
+          "symbol": "IRIS",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+          }
+        },
+        {
+          "chainName": "irisnet",
+          "sourceDenom": "uiris",
+          "chainType": "cosmos",
+          "chainId": "irishub-2",
           "symbol": "IRIS",
           "decimals": 6,
           "logoURIs": {
@@ -25494,7 +25506,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/andromeda/images/andromeda-logo.png"
       },
-      "coingeckoId": "andromeda-2",
       "categories": [],
       "transferMethods": [
         {
@@ -33289,7 +33300,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/optio/images/opt.png"
       },
-      "coingeckoId": "optio",
       "categories": [],
       "transferMethods": [
         {
@@ -50413,7 +50423,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/paxi/images/paxi.png"
       },
-      "coingeckoId": "paxi-network",
       "categories": [],
       "transferMethods": [
         {
@@ -56938,6 +56947,58 @@
       ],
       "variantGroupKey": "ibc/863B6B2B3A314BF44CF11F1C79B7EE3BBC7B79480AABF20C0C8083DDFDD7D479",
       "name": "TeaForTwo",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "irisnet",
+      "sourceDenom": "uiris",
+      "coinMinimalDenom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+      "symbol": "IRIS.irisnet",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+      },
+      "coingeckoId": "iris-network",
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "irisnet",
+            "chainId": "irishub-2",
+            "sourceDenom": "uiris",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111109",
+            "path": "transfer/channel-111109/uiris"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "irisnet",
+          "sourceDenom": "uiris",
+          "chainType": "cosmos",
+          "chainId": "irishub-2",
+          "symbol": "IRIS",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+      "name": "IRISnet",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,

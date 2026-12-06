@@ -231,7 +231,7 @@
       "base_denom": "ibc/E97634A40119F1898989C2A23224ED83FDD0A57EA46B3A094E287288D1672B44",
       "legacyAsset": true,
       "lastDowntimeDate": "2026-06-13T15:39:23.763Z",
-      "marketHealthStreak": 1
+      "marketHealthStreak": 2
     },
     {
       "base_denom": "ibc/9BCB27203424535B6230D594553F1659C77EC173E36D9CF4759E7186EE747E84",
@@ -714,7 +714,7 @@
     {
       "base_denom": "ibc/208B2F137CDE510B44C41947C045CFDC27F996A9D990EA64460BDD5B3DBEB2ED",
       "legacyAsset": true,
-      "marketHealthStreak": 0
+      "marketHealthStreak": 1
     },
     {
       "base_denom": "ibc/5A0060579D24FBE5268BEA74C3281E7FE533D361C41A99307B4998FEC611E46B",
@@ -1149,7 +1149,7 @@
     {
       "base_denom": "factory/osmo1q77cw0mmlluxu0wr29fcdd0tdnh78gzhkvhe4n6ulal9qvrtu43qtd0nh8/cac",
       "listingDate": "2024-05-06T12:00:00.000Z",
-      "marketHealthStreak": 5
+      "marketHealthStreak": 6
     },
     {
       "base_denom": "factory/osmo1q77cw0mmlluxu0wr29fcdd0tdnh78gzhkvhe4n6ulal9qvrtu43qtd0nh8/shitmos",
@@ -3890,7 +3890,7 @@
   "chains": [
     {
       "chain_name": "osmosis",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -3924,8 +3924,8 @@
               "url": "https://rpc-osmosis.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:04.592741552Z",
-              "latestBlockHeight": 77053890
+              "latestBlockTime": "2026-12-06T14:35:40.018798648Z",
+              "latestBlockHeight": 77155154
             }
           ]
         },
@@ -3940,7 +3940,8 @@
             {
               "test": "REST CORS",
               "url": "https://lcd-osmosis.keplr.app/",
-              "success": true
+              "success": false,
+              "errorType": "TIMEOUT"
             },
             {
               "test": "REST Endpoints",
@@ -3966,13 +3967,14 @@
           "url": "https://rpc-osmosis.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:04.592741552Z",
-          "latestBlockHeight": 77053890
+          "latestBlockTime": "2026-12-06T14:35:40.018798648Z",
+          "latestBlockHeight": 77155154
         },
         {
           "test": "REST CORS",
           "url": "https://lcd-osmosis.keplr.app/",
-          "success": true
+          "success": false,
+          "errorType": "TIMEOUT"
         },
         {
           "test": "REST Endpoints",
@@ -3987,7 +3989,7 @@
     },
     {
       "chain_name": "agoric",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4025,7 +4027,7 @@
               "url": "https://agoric.rpc.kjnodes.com/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -4045,295 +4047,15 @@
             {
               "test": "RPC WSS",
               "url": "wss://main.rpc.agoric.net/websocket",
-              "success": false,
-              "errorType": "WEBSOCKET_ERROR",
-              "errorMessage": "Unexpected server response: 400"
+              "success": true
             },
             {
               "test": "RPC Endpoints",
               "url": "https://main.rpc.agoric.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:36.674105729Z",
-              "latestBlockHeight": 28598237
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-rpc.stakeangle.com",
-          "isPrimary": false,
-          "orderTested": 2,
-          "connectivityPassed": true,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": "https://agoric-rpc.stakeangle.com/",
-              "success": false,
-              "errorMessage": "CORS Policy: undefined"
-            },
-            {
-              "test": "RPC WSS",
-              "url": "wss://agoric-rpc.stakeangle.com/websocket",
-              "success": false,
-              "errorType": "WEBSOCKET_ERROR",
-              "errorMessage": "Unexpected server response: 400"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-rpc.stakeangle.com/status",
-              "success": true,
-              "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:36.674105729Z",
-              "latestBlockHeight": 28598237
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-rpc.polkachu.com:443",
-          "isPrimary": false,
-          "orderTested": 3,
-          "connectivityPassed": true,
-          "corsPassed": true,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": "https://agoric-rpc.polkachu.com/",
-              "success": true
-            },
-            {
-              "test": "RPC WSS",
-              "url": "wss://agoric-rpc.polkachu.com/websocket",
-              "success": false,
-              "errorType": "WEBSOCKET_ERROR",
-              "errorMessage": "Unexpected server response: 400"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-rpc.polkachu.com/status",
-              "success": true,
-              "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:36.674105729Z",
-              "latestBlockHeight": 28598237
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-mainnet-rpc.autostake.com:443",
-          "isPrimary": false,
-          "orderTested": 4,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-mainnet-rpc.autostake.com/status",
-              "success": false,
-              "errorType": "HTTP_ERROR",
-              "errorMessage": "Invalid response: 404"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://rpc-agoric-01.stakeflow.io",
-          "isPrimary": false,
-          "orderTested": 5,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://rpc-agoric-01.stakeflow.io/status",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "getaddrinfo ENOTFOUND rpc-agoric-01.stakeflow.io"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-rpc.0base.dev",
-          "isPrimary": false,
-          "orderTested": 6,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-rpc.0base.dev/status",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "getaddrinfo ENOTFOUND agoric-rpc.0base.dev"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-rpc.w3coins.io",
-          "isPrimary": false,
-          "orderTested": 7,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-rpc.w3coins.io/status",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "getaddrinfo ENOTFOUND agoric-rpc.w3coins.io"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://rpc.agoric.stakewith.us",
-          "isPrimary": false,
-          "orderTested": 8,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://rpc.agoric.stakewith.us/status",
-              "success": false,
-              "errorType": "TIMEOUT",
-              "errorMessage": "Request timed out"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://agoric-rpc.stakeandrelax.net",
-          "isPrimary": false,
-          "orderTested": 9,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://agoric-rpc.stakeandrelax.net/status",
-              "success": false,
-              "errorType": "TIMEOUT",
-              "errorMessage": "Request timed out"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://rpc.agoric.bronbro.io:443",
-          "isPrimary": false,
-          "orderTested": 10,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://rpc.agoric.bronbro.io/status",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "Hostname/IP does not match certificate's altnames: Host: rpc.agoric.bronbro.io. is not in the cert's altnames: DNS:api.gluceradisplay.co.uk"
+              "latestBlockTime": "2026-12-06T14:36:11.543193989Z",
+              "latestBlockHeight": 28613544
             }
           ]
         },
@@ -4367,17 +4089,15 @@
         {
           "test": "RPC WSS",
           "url": "wss://main.rpc.agoric.net/websocket",
-          "success": false,
-          "errorType": "WEBSOCKET_ERROR",
-          "errorMessage": "Unexpected server response: 400"
+          "success": true
         },
         {
           "test": "RPC Endpoints",
           "url": "https://main.rpc.agoric.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:36.674105729Z",
-          "latestBlockHeight": 28598237
+          "latestBlockTime": "2026-12-06T14:36:11.543193989Z",
+          "latestBlockHeight": 28613544
         },
         {
           "test": "REST CORS",
@@ -4397,7 +4117,7 @@
     },
     {
       "chain_name": "cosmoshub",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4432,8 +4152,8 @@
               "url": "https://rpc-cosmoshub.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:54.494413244Z",
-              "latestBlockHeight": 34189077
+              "latestBlockTime": "2026-12-06T14:35:31.922390246Z",
+              "latestBlockHeight": 34204448
             }
           ]
         },
@@ -4448,7 +4168,8 @@
             {
               "test": "REST CORS",
               "url": "https://lcd-cosmoshub.keplr.app/",
-              "success": true
+              "success": false,
+              "errorType": "TIMEOUT"
             },
             {
               "test": "REST Endpoints",
@@ -4475,13 +4196,14 @@
           "url": "https://rpc-cosmoshub.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:35:54.494413244Z",
-          "latestBlockHeight": 34189077
+          "latestBlockTime": "2026-12-06T14:35:31.922390246Z",
+          "latestBlockHeight": 34204448
         },
         {
           "test": "REST CORS",
           "url": "https://lcd-cosmoshub.keplr.app/",
-          "success": true
+          "success": false,
+          "errorType": "TIMEOUT"
         },
         {
           "test": "REST Endpoints",
@@ -4492,17 +4214,11 @@
       "validatedEndpoints": {
         "rpcAddress": "https://rpc-cosmoshub.keplr.app",
         "restAddress": "https://lcd-cosmoshub.keplr.app"
-      },
-      "backupUsed": {
-        "rpcEndpointIndex": 1,
-        "restEndpointIndex": 0,
-        "rpcAddress": "https://rpc-cosmoshub.keplr.app",
-        "restAddress": "https://lcd-cosmoshub.keplr.app"
       }
     },
     {
       "chain_name": "terra",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4536,8 +4252,8 @@
               "url": "https://rpc.terra-classic.hexxagon.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:54.634943457Z",
-              "latestBlockHeight": 31587043
+              "latestBlockTime": "2026-12-06T14:35:35.032131324Z",
+              "latestBlockHeight": 31601532
             }
           ]
         },
@@ -4578,8 +4294,8 @@
           "url": "https://rpc.terra-classic.hexxagon.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:35:54.634943457Z",
-          "latestBlockHeight": 31587043
+          "latestBlockTime": "2026-12-06T14:35:35.032131324Z",
+          "latestBlockHeight": 31601532
         },
         {
           "test": "REST CORS",
@@ -4599,7 +4315,7 @@
     },
     {
       "chain_name": "secretnetwork",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4664,8 +4380,8 @@
               "url": "https://rpc.lavenderfive.com/secretnetwork/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:18.06663085Z",
-              "latestBlockHeight": 28413418
+              "latestBlockTime": "2026-12-06T14:35:54.128311005Z",
+              "latestBlockHeight": 28429019
             }
           ]
         },
@@ -4730,8 +4446,8 @@
           "url": "https://rpc.lavenderfive.com/secretnetwork/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:18.06663085Z",
-          "latestBlockHeight": 28413418
+          "latestBlockTime": "2026-12-06T14:35:54.128311005Z",
+          "latestBlockHeight": 28429019
         },
         {
           "test": "REST CORS",
@@ -4751,7 +4467,7 @@
     },
     {
       "chain_name": "akash",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4785,8 +4501,8 @@
               "url": "https://rpc-akash.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:21.730501165Z",
-              "latestBlockHeight": 29821382
+              "latestBlockTime": "2026-12-06T14:35:56.801255317Z",
+              "latestBlockHeight": 29836080
             }
           ]
         },
@@ -4827,8 +4543,8 @@
           "url": "https://rpc-akash.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:21.730501165Z",
-          "latestBlockHeight": 29821382
+          "latestBlockTime": "2026-12-06T14:35:56.801255317Z",
+          "latestBlockHeight": 29836080
         },
         {
           "test": "REST CORS",
@@ -4848,7 +4564,7 @@
     },
     {
       "chain_name": "regen",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4882,8 +4598,8 @@
               "url": "https://rpc-regen.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:18.434364528Z",
-              "latestBlockHeight": 30085989
+              "latestBlockTime": "2026-12-06T14:35:55.113941698Z",
+              "latestBlockHeight": 30101653
             }
           ]
         },
@@ -4924,8 +4640,8 @@
           "url": "https://rpc-regen.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:18.434364528Z",
-          "latestBlockHeight": 30085989
+          "latestBlockTime": "2026-12-06T14:35:55.113941698Z",
+          "latestBlockHeight": 30101653
         },
         {
           "test": "REST CORS",
@@ -4945,7 +4661,7 @@
     },
     {
       "chain_name": "sentinel",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -4979,8 +4695,8 @@
               "url": "https://rpc-sentinel.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:22.395580755Z",
-              "latestBlockHeight": 33324281
+              "latestBlockTime": "2026-12-06T14:35:57.42790052Z",
+              "latestBlockHeight": 33348644
             }
           ]
         },
@@ -5021,8 +4737,8 @@
           "url": "https://rpc-sentinel.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:22.395580755Z",
-          "latestBlockHeight": 33324281
+          "latestBlockTime": "2026-12-06T14:35:57.42790052Z",
+          "latestBlockHeight": 33348644
         },
         {
           "test": "REST CORS",
@@ -5042,7 +4758,7 @@
     },
     {
       "chain_name": "persistence",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -5076,8 +4792,8 @@
               "url": "https://rpc-persistence.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:23.998051571Z",
-              "latestBlockHeight": 30480585
+              "latestBlockTime": "2026-12-06T14:35:58.859313039Z",
+              "latestBlockHeight": 30496075
             }
           ]
         },
@@ -5118,8 +4834,8 @@
           "url": "https://rpc-persistence.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:23.998051571Z",
-          "latestBlockHeight": 30480585
+          "latestBlockTime": "2026-12-06T14:35:58.859313039Z",
+          "latestBlockHeight": 30496075
         },
         {
           "test": "REST CORS",
@@ -5289,7 +5005,7 @@
     },
     {
       "chain_name": "cryptoorgchain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -5323,8 +5039,8 @@
               "url": "https://rpc-crypto-org.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:22.072414975Z",
-              "latestBlockHeight": 33177164
+              "latestBlockTime": "2026-12-06T14:35:58.677979196Z",
+              "latestBlockHeight": 33194225
             }
           ]
         },
@@ -5365,8 +5081,8 @@
           "url": "https://rpc-crypto-org.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:22.072414975Z",
-          "latestBlockHeight": 33177164
+          "latestBlockTime": "2026-12-06T14:35:58.677979196Z",
+          "latestBlockHeight": 33194225
         },
         {
           "test": "REST CORS",
@@ -5729,7 +5445,7 @@
     },
     {
       "chain_name": "juno",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -5763,8 +5479,8 @@
               "url": "https://rpc-juno.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:27.466331687Z",
-              "latestBlockHeight": 44430761
+              "latestBlockTime": "2026-12-06T14:36:03.422689694Z",
+              "latestBlockHeight": 44463592
             }
           ]
         },
@@ -5805,8 +5521,8 @@
           "url": "https://rpc-juno.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:27.466331687Z",
-          "latestBlockHeight": 44430761
+          "latestBlockTime": "2026-12-06T14:36:03.422689694Z",
+          "latestBlockHeight": 44463592
         },
         {
           "test": "REST CORS",
@@ -5933,7 +5649,7 @@
     },
     {
       "chain_name": "likecoin",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -5967,8 +5683,8 @@
               "url": "https://mainnet-node.like.co/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:57.719230311Z",
-              "latestBlockHeight": 27903885
+              "latestBlockTime": "2026-12-06T14:35:19.845262408Z",
+              "latestBlockHeight": 27919854
             }
           ]
         },
@@ -6009,8 +5725,8 @@
           "url": "https://mainnet-node.like.co/rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:35:57.719230311Z",
-          "latestBlockHeight": 27903885
+          "latestBlockTime": "2026-12-06T14:35:19.845262408Z",
+          "latestBlockHeight": 27919854
         },
         {
           "test": "REST CORS",
@@ -6030,7 +5746,7 @@
     },
     {
       "chain_name": "impacthub",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -6067,130 +5783,8 @@
               "url": "https://impacthub.ixo.world/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:56.902305719Z",
-              "latestBlockHeight": 20402505
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://ixo.rpc.m.stavr.tech:443",
-          "isPrimary": false,
-          "orderTested": 1,
-          "connectivityPassed": true,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": "https://ixo.rpc.m.stavr.tech/",
-              "success": false,
-              "errorMessage": "CORS Policy: undefined"
-            },
-            {
-              "test": "RPC WSS",
-              "url": "wss://ixo.rpc.m.stavr.tech/websocket",
-              "success": true
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://ixo.rpc.m.stavr.tech/status",
-              "success": true,
-              "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:56.902305719Z",
-              "latestBlockHeight": 20402505
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://ixo-rpc.bluestake.net:443",
-          "isPrimary": false,
-          "orderTested": 2,
-          "connectivityPassed": true,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": "https://ixo-rpc.bluestake.net/",
-              "success": false,
-              "errorMessage": "CORS Policy: undefined"
-            },
-            {
-              "test": "RPC WSS",
-              "url": "wss://ixo-rpc.bluestake.net/websocket",
-              "success": false,
-              "errorType": "WEBSOCKET_ERROR",
-              "errorMessage": "Unexpected server response: 400"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://ixo-rpc.bluestake.net/status",
-              "success": true,
-              "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:02.572815672Z",
-              "latestBlockHeight": 20402506
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://proxies.sifchain.finance/api/impacthub-3/rpc",
-          "isPrimary": false,
-          "orderTested": 3,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://proxies.sifchain.finance/api/impacthub-3/rpc/status",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "Invalid response: 301"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://rpc.lavenderfive.com:443/impacthub",
-          "isPrimary": false,
-          "orderTested": 4,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://rpc.lavenderfive.com/impacthub/status",
-              "success": false,
-              "errorType": "HTTP_ERROR",
-              "errorMessage": "Invalid response: 503"
+              "latestBlockTime": "2026-12-06T14:35:34.634616407Z",
+              "latestBlockHeight": 20417815
             }
           ]
         },
@@ -6198,7 +5792,7 @@
           "type": "rpc",
           "address": "https://ixo.ibs.team/rpc",
           "isPrimary": false,
-          "orderTested": 5,
+          "orderTested": 1,
           "connectivityPassed": true,
           "corsPassed": true,
           "testResults": [
@@ -6217,8 +5811,8 @@
               "url": "https://ixo.ibs.team/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:02.572815672Z",
-              "latestBlockHeight": 20402506
+              "latestBlockTime": "2026-12-06T14:35:34.634616407Z",
+              "latestBlockHeight": 20417815
             }
           ]
         },
@@ -6260,8 +5854,8 @@
           "url": "https://ixo.ibs.team/rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:02.572815672Z",
-          "latestBlockHeight": 20402506
+          "latestBlockTime": "2026-12-06T14:35:34.634616407Z",
+          "latestBlockHeight": 20417815
         },
         {
           "test": "REST CORS",
@@ -6278,17 +5872,11 @@
       "validatedEndpoints": {
         "rpcAddress": "https://ixo.ibs.team/rpc",
         "restAddress": "https://impacthub.ixo.world/rest/"
-      },
-      "backupUsed": {
-        "rpcEndpointIndex": 5,
-        "restEndpointIndex": 0,
-        "rpcAddress": "https://ixo.ibs.team/rpc",
-        "restAddress": "https://impacthub.ixo.world/rest/"
       }
     },
     {
       "chain_name": "bitcanna",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -6325,8 +5913,8 @@
               "url": "https://bcna.rpc.arcturian.tech/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:05.949075251Z",
-              "latestBlockHeight": 27994915
+              "latestBlockTime": "2026-12-06T14:35:35.429293991Z",
+              "latestBlockHeight": 28009898
             }
           ]
         },
@@ -6353,8 +5941,8 @@
               "url": "https://rpc.bitcanna.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:05.949075251Z",
-              "latestBlockHeight": 27994915
+              "latestBlockTime": "2026-12-06T14:35:35.429293991Z",
+              "latestBlockHeight": 28009898
             }
           ]
         },
@@ -6396,8 +5984,8 @@
           "url": "https://rpc.bitcanna.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:05.949075251Z",
-          "latestBlockHeight": 27994915
+          "latestBlockTime": "2026-12-06T14:35:35.429293991Z",
+          "latestBlockHeight": 28009898
         },
         {
           "test": "REST CORS",
@@ -6418,7 +6006,7 @@
     },
     {
       "chain_name": "bitsong",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -6452,8 +6040,8 @@
               "url": "https://rpc.explorebitsong.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:05.255899771Z",
-              "latestBlockHeight": 31193422
+              "latestBlockTime": "2026-12-06T14:35:36.844070171Z",
+              "latestBlockHeight": 31208880
             }
           ]
         },
@@ -6494,8 +6082,8 @@
           "url": "https://rpc.explorebitsong.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:05.255899771Z",
-          "latestBlockHeight": 31193422
+          "latestBlockTime": "2026-12-06T14:35:36.844070171Z",
+          "latestBlockHeight": 31208880
         },
         {
           "test": "REST CORS",
@@ -6963,7 +6551,7 @@
     },
     {
       "chain_name": "panacea",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -6997,8 +6585,8 @@
               "url": "https://rpc.gopanacea.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:09.076332842Z",
-              "latestBlockHeight": 29681654
+              "latestBlockTime": "2026-12-06T14:35:41.031326646Z",
+              "latestBlockHeight": 29696794
             }
           ]
         },
@@ -7040,8 +6628,8 @@
           "url": "https://rpc.gopanacea.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:09.076332842Z",
-          "latestBlockHeight": 29681654
+          "latestBlockTime": "2026-12-06T14:35:41.031326646Z",
+          "latestBlockHeight": 29696794
         },
         {
           "test": "REST CORS",
@@ -7933,7 +7521,7 @@
     },
     {
       "chain_name": "cheqd",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -7967,8 +7555,8 @@
               "url": "https://rpc.cheqd.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:07.159151861Z",
-              "latestBlockHeight": 27475555
+              "latestBlockTime": "2026-12-06T14:35:40.128239983Z",
+              "latestBlockHeight": 27490146
             }
           ]
         },
@@ -8009,8 +7597,8 @@
           "url": "https://rpc.cheqd.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:07.159151861Z",
-          "latestBlockHeight": 27475555
+          "latestBlockTime": "2026-12-06T14:35:40.128239983Z",
+          "latestBlockHeight": 27490146
         },
         {
           "test": "REST CORS",
@@ -9136,7 +8724,7 @@
     },
     {
       "chain_name": "chihuahua",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -9170,8 +8758,8 @@
               "url": "https://rpc.chihuahua.wtf/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:05.874713614Z",
-              "latestBlockHeight": 26504409
+              "latestBlockTime": "2026-12-06T14:35:38.980693595Z",
+              "latestBlockHeight": 26519152
             }
           ]
         },
@@ -9212,8 +8800,8 @@
           "url": "https://rpc.chihuahua.wtf/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:05.874713614Z",
-          "latestBlockHeight": 26504409
+          "latestBlockTime": "2026-12-06T14:35:38.980693595Z",
+          "latestBlockHeight": 26519152
         },
         {
           "test": "REST CORS",
@@ -9922,7 +9510,7 @@
     },
     {
       "chain_name": "desmos",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -9959,8 +9547,8 @@
               "url": "https://rpc.mainnet.desmos.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:01.876909586Z",
-              "latestBlockHeight": 31444995
+              "latestBlockTime": "2026-12-06T14:35:31.376582259Z",
+              "latestBlockHeight": 31454442
             }
           ]
         },
@@ -9987,8 +9575,8 @@
               "url": "https://desmos-rpc.staketab.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:01.876909586Z",
-              "latestBlockHeight": 31444995
+              "latestBlockTime": "2026-12-06T14:35:31.376582259Z",
+              "latestBlockHeight": 31454442
             }
           ]
         },
@@ -10030,8 +9618,8 @@
           "url": "https://desmos-rpc.staketab.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:01.876909586Z",
-          "latestBlockHeight": 31444995
+          "latestBlockTime": "2026-12-06T14:35:31.376582259Z",
+          "latestBlockHeight": 31454442
         },
         {
           "test": "REST CORS",
@@ -10212,7 +9800,7 @@
     },
     {
       "chain_name": "sommelier",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -10246,8 +9834,8 @@
               "url": "https://rpc-sommelier.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:30.449021649Z",
-              "latestBlockHeight": 29146498
+              "latestBlockTime": "2026-12-06T14:36:12.032095989Z",
+              "latestBlockHeight": 29163348
             }
           ]
         },
@@ -10288,8 +9876,8 @@
           "url": "https://rpc-sommelier.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:30.449021649Z",
-          "latestBlockHeight": 29146498
+          "latestBlockTime": "2026-12-06T14:36:12.032095989Z",
+          "latestBlockHeight": 29163348
         },
         {
           "test": "REST CORS",
@@ -10628,7 +10216,7 @@
     },
     {
       "chain_name": "bandchain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -10662,8 +10250,8 @@
               "url": "https://band.ibs.team/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:27.988759354Z",
-              "latestBlockHeight": 79659766
+              "latestBlockTime": "2026-12-06T14:36:02.715172552Z",
+              "latestBlockHeight": 79738619
             }
           ]
         },
@@ -10705,8 +10293,8 @@
           "url": "https://band.ibs.team/rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:27.988759354Z",
-          "latestBlockHeight": 79659766
+          "latestBlockTime": "2026-12-06T14:36:02.715172552Z",
+          "latestBlockHeight": 79738619
         },
         {
           "test": "REST CORS",
@@ -11817,7 +11405,7 @@
     },
     {
       "chain_name": "gravitybridge",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -11851,8 +11439,8 @@
               "url": "https://gravitychain.io:26657/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:23.775110758Z",
-              "latestBlockHeight": 24896666
+              "latestBlockTime": "2026-12-06T14:35:56.675838065Z",
+              "latestBlockHeight": 24911744
             }
           ]
         },
@@ -11894,8 +11482,8 @@
           "url": "https://gravitychain.io:26657/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:23.775110758Z",
-          "latestBlockHeight": 24896666
+          "latestBlockTime": "2026-12-06T14:35:56.675838065Z",
+          "latestBlockHeight": 24911744
         },
         {
           "test": "REST CORS",
@@ -11916,7 +11504,7 @@
     },
     {
       "chain_name": "decentr",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -11981,8 +11569,8 @@
               "url": "https://rpc.decentr.chaintools.tech/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:23.151877839Z",
-              "latestBlockHeight": 28394853
+              "latestBlockTime": "2026-12-06T14:35:55.751574863Z",
+              "latestBlockHeight": 28410578
             }
           ]
         },
@@ -12047,8 +11635,8 @@
           "url": "https://rpc.decentr.chaintools.tech/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:23.151877839Z",
-          "latestBlockHeight": 28394853
+          "latestBlockTime": "2026-12-06T14:35:55.751574863Z",
+          "latestBlockHeight": 28410578
         },
         {
           "test": "REST CORS",
@@ -12068,7 +11656,7 @@
     },
     {
       "chain_name": "shentu",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -12115,26 +11703,397 @@
           "address": "https://rpc.shentu.org:443",
           "isPrimary": true,
           "orderTested": 1,
+          "connectivityPassed": false,
+          "corsPassed": true,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://rpc.shentu.org/status",
+              "success": false,
+              "errorType": "TIMEOUT",
+              "errorMessage": "Request timed out"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu.rpc.m.stavr.tech:443",
+          "isPrimary": false,
+          "orderTested": 2,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu.rpc.m.stavr.tech/status",
+              "success": false,
+              "errorType": "TIMEOUT",
+              "errorMessage": "Request timed out"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.ramuchi.tech",
+          "isPrimary": false,
+          "orderTested": 3,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.ramuchi.tech/status",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-rpc.ramuchi.tech"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://rpc-shentu-01.stakeflow.io",
+          "isPrimary": false,
+          "orderTested": 4,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://rpc-shentu-01.stakeflow.io/status",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND rpc-shentu-01.stakeflow.io"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.publicnode.com:443",
+          "isPrimary": false,
+          "orderTested": 5,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.publicnode.com/status",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 404"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.highstakes.ch",
+          "isPrimary": false,
+          "orderTested": 6,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": "https://shentu-rpc.highstakes.ch/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "RPC WSS",
+              "url": "wss://shentu-rpc.highstakes.ch/websocket",
+              "success": false,
+              "errorType": "WEBSOCKET_ERROR",
+              "errorMessage": "Unexpected server response: 400"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.highstakes.ch/status",
+              "success": true,
+              "stale": false,
+              "latestBlockTime": "2026-12-06T14:36:15.021588171Z",
+              "latestBlockHeight": 32381595
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.panthea.eu",
+          "isPrimary": false,
+          "orderTested": 7,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.panthea.eu/status",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 429"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.kleomedes.network",
+          "isPrimary": false,
+          "orderTested": 8,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": "https://shentu-rpc.kleomedes.network/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "RPC WSS",
+              "url": "wss://shentu-rpc.kleomedes.network/websocket",
+              "success": true
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.kleomedes.network/status",
+              "success": true,
+              "stale": false,
+              "latestBlockTime": "2026-12-06T14:36:38.054000724Z",
+              "latestBlockHeight": 32381599
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.chainroot.io",
+          "isPrimary": false,
+          "orderTested": 9,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.chainroot.io/status",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-rpc.chainroot.io"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.node39.top:443",
+          "isPrimary": false,
+          "orderTested": 10,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.node39.top/status",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-rpc.node39.top"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-mainnet-rpc.shazoes.xyz",
+          "isPrimary": false,
+          "orderTested": 11,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC WSS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-mainnet-rpc.shazoes.xyz/status",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 502"
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu.api.pocket.network",
+          "isPrimary": false,
+          "orderTested": 12,
           "connectivityPassed": true,
           "corsPassed": true,
           "testResults": [
             {
               "test": "RPC CORS",
-              "url": "https://rpc.shentu.org/",
+              "url": "https://shentu.api.pocket.network/",
               "success": true
             },
             {
               "test": "RPC WSS",
-              "url": "wss://rpc.shentu.org/websocket",
-              "success": true
+              "url": "wss://shentu.api.pocket.network/websocket",
+              "success": false,
+              "errorType": "WEBSOCKET_ERROR",
+              "errorMessage": "Unexpected server response: 402"
             },
             {
               "test": "RPC Endpoints",
-              "url": "https://rpc.shentu.org/status",
+              "url": "https://shentu.api.pocket.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:32.098578449Z",
-              "latestBlockHeight": 32366619
+              "latestBlockTime": "2026-12-06T14:36:38.054000724Z",
+              "latestBlockHeight": 32381599
+            }
+          ]
+        },
+        {
+          "type": "rpc",
+          "address": "https://shentu-rpc.polkachu.com:443",
+          "isPrimary": false,
+          "orderTested": 13,
+          "connectivityPassed": true,
+          "corsPassed": true,
+          "testResults": [
+            {
+              "test": "RPC CORS",
+              "url": "https://shentu-rpc.polkachu.com/",
+              "success": true
+            },
+            {
+              "test": "RPC WSS",
+              "url": "wss://shentu-rpc.polkachu.com/websocket",
+              "success": false,
+              "errorType": "WEBSOCKET_ERROR",
+              "errorMessage": "Unexpected server response: 400"
+            },
+            {
+              "test": "RPC Endpoints",
+              "url": "https://shentu-rpc.polkachu.com/status",
+              "success": true,
+              "stale": false,
+              "latestBlockTime": "2026-12-06T14:36:38.054000724Z",
+              "latestBlockHeight": 32381599
             }
           ]
         },
@@ -12167,18 +12126,293 @@
           "address": "https://rest.shentu.org/",
           "isPrimary": true,
           "orderTested": 1,
+          "connectivityPassed": false,
+          "corsPassed": true,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://rest.shentu.org/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "TIMEOUT",
+              "errorMessage": "Request timed out"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.polkachu.com",
+          "isPrimary": false,
+          "orderTested": 2,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": "https://shentu-api.polkachu.com/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.polkachu.com/cosmos/base/tendermint/v1beta1/node_info",
+              "success": true
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu.api.m.stavr.tech",
+          "isPrimary": false,
+          "orderTested": 3,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": "https://shentu.api.m.stavr.tech/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu.api.m.stavr.tech/cosmos/base/tendermint/v1beta1/node_info",
+              "success": true
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.ramuchi.tech",
+          "isPrimary": false,
+          "orderTested": 4,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.ramuchi.tech/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-api.ramuchi.tech"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://api-shentu-01.stakeflow.io",
+          "isPrimary": false,
+          "orderTested": 5,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://api-shentu-01.stakeflow.io/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND api-shentu-01.stakeflow.io"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-rest.publicnode.com",
+          "isPrimary": false,
+          "orderTested": 6,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-rest.publicnode.com/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 404"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.highstakes.ch",
+          "isPrimary": false,
+          "orderTested": 7,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": "https://shentu-api.highstakes.ch/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.highstakes.ch/cosmos/base/tendermint/v1beta1/node_info",
+              "success": true
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.panthea.eu",
+          "isPrimary": false,
+          "orderTested": 8,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.panthea.eu/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 429"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.kleomedes.network",
+          "isPrimary": false,
+          "orderTested": 9,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": "https://shentu-api.kleomedes.network/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.kleomedes.network/cosmos/base/tendermint/v1beta1/node_info",
+              "success": true
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.chainroot.io",
+          "isPrimary": false,
+          "orderTested": 10,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.chainroot.io/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-api.chainroot.io"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-api.node39.top:443",
+          "isPrimary": false,
+          "orderTested": 11,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-api.node39.top/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND shentu-api.node39.top"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu-mainnet-api.shazoes.xyz",
+          "isPrimary": false,
+          "orderTested": 12,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://shentu-mainnet-api.shazoes.xyz/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 502"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://shentu.api.pocket.network",
+          "isPrimary": false,
+          "orderTested": 13,
           "connectivityPassed": true,
           "corsPassed": true,
           "testResults": [
             {
               "test": "REST CORS",
-              "url": "https://rest.shentu.org/",
-              "success": false,
-              "errorType": "TIMEOUT"
+              "url": "https://shentu.api.pocket.network/",
+              "success": true
             },
             {
               "test": "REST Endpoints",
-              "url": "https://rest.shentu.org/cosmos/base/tendermint/v1beta1/node_info",
+              "url": "https://shentu.api.pocket.network/cosmos/base/tendermint/v1beta1/node_info",
               "success": true
             }
           ]
@@ -12187,48 +12421,49 @@
       "validationResults": [
         {
           "test": "RPC CORS",
-          "url": "https://rpc.shentu.org/",
+          "url": "https://shentu.api.pocket.network/",
           "success": true
         },
         {
           "test": "RPC WSS",
-          "url": "wss://rpc.shentu.org/websocket",
-          "success": true
+          "url": "wss://shentu.api.pocket.network/websocket",
+          "success": false,
+          "errorType": "WEBSOCKET_ERROR",
+          "errorMessage": "Unexpected server response: 402"
         },
         {
           "test": "RPC Endpoints",
-          "url": "https://rpc.shentu.org/status",
+          "url": "https://shentu.api.pocket.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:32.098578449Z",
-          "latestBlockHeight": 32366619
+          "latestBlockTime": "2026-12-06T14:36:38.054000724Z",
+          "latestBlockHeight": 32381599
         },
         {
           "test": "REST CORS",
-          "url": "https://rest.shentu.org/",
-          "success": false,
-          "errorType": "TIMEOUT"
+          "url": "https://shentu.api.pocket.network/",
+          "success": true
         },
         {
           "test": "REST Endpoints",
-          "url": "https://rest.shentu.org/cosmos/base/tendermint/v1beta1/node_info",
+          "url": "https://shentu.api.pocket.network/cosmos/base/tendermint/v1beta1/node_info",
           "success": true
         }
       ],
       "validatedEndpoints": {
-        "rpcAddress": "https://rpc.shentu.org:443",
-        "restAddress": "https://rest.shentu.org/"
+        "rpcAddress": "https://shentu.api.pocket.network",
+        "restAddress": "https://shentu.api.pocket.network"
       },
       "backupUsed": {
-        "rpcEndpointIndex": 5,
-        "restEndpointIndex": 6,
-        "rpcAddress": "https://rpc.shentu.org:443",
-        "restAddress": "https://rest.shentu.org/"
+        "rpcEndpointIndex": 11,
+        "restEndpointIndex": 12,
+        "rpcAddress": "https://shentu.api.pocket.network",
+        "restAddress": "https://shentu.api.pocket.network"
       }
     },
     {
       "chain_name": "carbon",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -12359,7 +12594,7 @@
               "url": "https://rpc.carbon.blockhunters.org/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -12486,7 +12721,7 @@
               "url": "https://rest.carbon.blockhunters.org/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -12559,7 +12794,7 @@
     },
     {
       "chain_name": "injective",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -12595,8 +12830,8 @@
               "url": "https://injective-rpc.polkachu.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:38.355603111Z",
-              "latestBlockHeight": 194715394
+              "latestBlockTime": "2026-12-06T13:44:38.054725529Z",
+              "latestBlockHeight": 194852453
             }
           ]
         },
@@ -12623,8 +12858,8 @@
               "url": "https://injective-rpc.publicnode.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:38.915554578Z",
-              "latestBlockHeight": 194715395
+              "latestBlockTime": "2026-12-06T14:36:16.043611549Z",
+              "latestBlockHeight": 194857578
             }
           ]
         },
@@ -12666,8 +12901,8 @@
           "url": "https://injective-rpc.publicnode.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:38.915554578Z",
-          "latestBlockHeight": 194715395
+          "latestBlockTime": "2026-12-06T14:36:16.043611549Z",
+          "latestBlockHeight": 194857578
         },
         {
           "test": "REST CORS",
@@ -12795,7 +13030,7 @@
     },
     {
       "chain_name": "fetchhub",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -12829,8 +13064,8 @@
               "url": "https://rpc-fetchhub.fetch.ai/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:23.420037582Z",
-              "latestBlockHeight": 30446858
+              "latestBlockTime": "2026-12-06T14:36:08.89213872Z",
+              "latestBlockHeight": 30461557
             }
           ]
         },
@@ -12871,8 +13106,8 @@
           "url": "https://rpc-fetchhub.fetch.ai/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:23.420037582Z",
-          "latestBlockHeight": 30446858
+          "latestBlockTime": "2026-12-06T14:36:08.89213872Z",
+          "latestBlockHeight": 30461557
         },
         {
           "test": "REST CORS",
@@ -13187,7 +13422,7 @@
     },
     {
       "chain_name": "provenance",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -13222,8 +13457,8 @@
               "url": "https://rpc.provenance.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:34.938101436Z",
-              "latestBlockHeight": 35099323
+              "latestBlockTime": "2026-12-06T14:36:10.673437433Z",
+              "latestBlockHeight": 35119282
             }
           ]
         },
@@ -13266,8 +13501,8 @@
           "url": "https://rpc.provenance.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:34.938101436Z",
-          "latestBlockHeight": 35099323
+          "latestBlockTime": "2026-12-06T14:36:10.673437433Z",
+          "latestBlockHeight": 35119282
         },
         {
           "test": "REST CORS",
@@ -14542,7 +14777,7 @@
     },
     {
       "chain_name": "terra2",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -14576,8 +14811,8 @@
               "url": "https://rpc.lavenderfive.com/terra2/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:29.137871906Z",
-              "latestBlockHeight": 24061484
+              "latestBlockTime": "2026-12-06T14:36:12.592890075Z",
+              "latestBlockHeight": 24076429
             }
           ]
         },
@@ -14618,8 +14853,8 @@
           "url": "https://rpc.lavenderfive.com/terra2/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:29.137871906Z",
-          "latestBlockHeight": 24061484
+          "latestBlockTime": "2026-12-06T14:36:12.592890075Z",
+          "latestBlockHeight": 24076429
         },
         {
           "test": "REST CORS",
@@ -14982,7 +15217,7 @@
     },
     {
       "chain_name": "kava",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -15016,8 +15251,8 @@
               "url": "https://rpc-kava.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:37.117796745Z",
-              "latestBlockHeight": 23808523
+              "latestBlockTime": "2026-12-06T14:36:19.546005588Z",
+              "latestBlockHeight": 23823631
             }
           ]
         },
@@ -15058,8 +15293,8 @@
           "url": "https://rpc-kava.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:37.117796745Z",
-          "latestBlockHeight": 23808523
+          "latestBlockTime": "2026-12-06T14:36:19.546005588Z",
+          "latestBlockHeight": 23823631
         },
         {
           "test": "REST CORS",
@@ -15079,7 +15314,7 @@
     },
     {
       "chain_name": "genesisl1",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -15113,8 +15348,8 @@
               "url": "https://26657.genesisl1.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:12.897218451Z",
-              "latestBlockHeight": 14156816
+              "latestBlockTime": "2026-12-06T14:35:57.794462134Z",
+              "latestBlockHeight": 14162780
             }
           ]
         },
@@ -15156,8 +15391,8 @@
           "url": "https://26657.genesisl1.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:12.897218451Z",
-          "latestBlockHeight": 14156816
+          "latestBlockTime": "2026-12-06T14:35:57.794462134Z",
+          "latestBlockHeight": 14162780
         },
         {
           "test": "REST CORS",
@@ -17052,7 +17287,7 @@
     },
     {
       "chain_name": "oraichain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -17086,8 +17321,8 @@
               "url": "https://rpc.orai.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:42.096278813Z",
-              "latestBlockHeight": 132829893
+              "latestBlockTime": "2026-12-06T14:36:18.434935486Z",
+              "latestBlockHeight": 132961096
             }
           ]
         },
@@ -17129,8 +17364,8 @@
           "url": "https://rpc.orai.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:42.096278813Z",
-          "latestBlockHeight": 132829893
+          "latestBlockTime": "2026-12-06T14:36:18.434935486Z",
+          "latestBlockHeight": 132961096
         },
         {
           "test": "REST CORS",
@@ -17576,7 +17811,7 @@
     },
     {
       "chain_name": "stride",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -19436,7 +19671,7 @@
     },
     {
       "chain_name": "celestia",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -19470,8 +19705,8 @@
               "url": "https://rpc.lunaroasis.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:52.078005851Z",
-              "latestBlockHeight": 16526325
+              "latestBlockTime": "2026-12-06T14:36:29.338951124Z",
+              "latestBlockHeight": 16556788
             }
           ]
         },
@@ -19536,8 +19771,8 @@
           "url": "https://rpc.lunaroasis.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:52.078005851Z",
-          "latestBlockHeight": 16526325
+          "latestBlockTime": "2026-12-06T14:36:29.338951124Z",
+          "latestBlockHeight": 16556788
         },
         {
           "test": "REST CORS",
@@ -19557,7 +19792,7 @@
     },
     {
       "chain_name": "noble",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -19593,8 +19828,8 @@
               "url": "https://noble-rpc.polkachu.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:43.356391194Z",
-              "latestBlockHeight": 65577587
+              "latestBlockTime": "2026-12-06T14:36:21.310745671Z",
+              "latestBlockHeight": 65652965
             }
           ]
         },
@@ -19621,8 +19856,8 @@
               "url": "https://rpc.lavenderfive.com/noble/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:45.755641942Z",
-              "latestBlockHeight": 65577589
+              "latestBlockTime": "2026-12-06T14:36:21.310745671Z",
+              "latestBlockHeight": 65652965
             }
           ]
         },
@@ -19664,8 +19899,8 @@
           "url": "https://rpc.lavenderfive.com/noble/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:45.755641942Z",
-          "latestBlockHeight": 65577589
+          "latestBlockTime": "2026-12-06T14:36:21.310745671Z",
+          "latestBlockHeight": 65652965
         },
         {
           "test": "REST CORS",
@@ -19952,7 +20187,7 @@
     },
     {
       "chain_name": "unification",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -19990,7 +20225,7 @@
               "url": "https://rpc.unification.chainmasters.ninja/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -20017,8 +20252,8 @@
               "url": "https://rpc.unification.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:33.390338183Z",
-              "latestBlockHeight": 24758900
+              "latestBlockTime": "2026-12-06T14:36:14.430011415Z",
+              "latestBlockHeight": 24774330
             }
           ]
         },
@@ -20042,7 +20277,7 @@
               "url": "https://rest.unification.chainmasters.ninja/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -20083,8 +20318,8 @@
           "url": "https://rpc.unification.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:33.390338183Z",
-          "latestBlockHeight": 24758900
+          "latestBlockTime": "2026-12-06T14:36:14.430011415Z",
+          "latestBlockHeight": 24774330
         },
         {
           "test": "REST CORS",
@@ -20104,7 +20339,7 @@
     },
     {
       "chain_name": "passage",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -20169,8 +20404,8 @@
               "url": "https://rpc.passage.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:43.327972721Z",
-              "latestBlockHeight": 22195171
+              "latestBlockTime": "2026-12-06T14:36:20.402431718Z",
+              "latestBlockHeight": 22210515
             }
           ]
         },
@@ -20235,8 +20470,8 @@
           "url": "https://rpc.passage.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:43.327972721Z",
-          "latestBlockHeight": 22195171
+          "latestBlockTime": "2026-12-06T14:36:20.402431718Z",
+          "latestBlockHeight": 22210515
         },
         {
           "test": "REST CORS",
@@ -20256,7 +20491,7 @@
     },
     {
       "chain_name": "jackal",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -20290,8 +20525,8 @@
               "url": "https://rpc.jackal.nodestake.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:36.575732762Z",
-              "latestBlockHeight": 20973286
+              "latestBlockTime": "2026-12-06T14:36:11.065525115Z",
+              "latestBlockHeight": 20987664
             }
           ]
         },
@@ -20333,8 +20568,8 @@
           "url": "https://rpc.jackal.nodestake.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:36.575732762Z",
-          "latestBlockHeight": 20973286
+          "latestBlockTime": "2026-12-06T14:36:11.065525115Z",
+          "latestBlockHeight": 20987664
         },
         {
           "test": "REST CORS",
@@ -20355,7 +20590,7 @@
     },
     {
       "chain_name": "beezee",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -20389,8 +20624,8 @@
               "url": "https://rpc.getbze.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:36.727320215Z",
-              "latestBlockHeight": 25849976
+              "latestBlockTime": "2026-12-06T14:36:14.842602045Z",
+              "latestBlockHeight": 25864907
             }
           ]
         },
@@ -20431,8 +20666,8 @@
           "url": "https://rpc.getbze.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:36.727320215Z",
-          "latestBlockHeight": 25849976
+          "latestBlockTime": "2026-12-06T14:36:14.842602045Z",
+          "latestBlockHeight": 25864907
         },
         {
           "test": "REST CORS",
@@ -20878,7 +21113,7 @@
     },
     {
       "chain_name": "medasdigital",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -22996,7 +23231,7 @@
     },
     {
       "chain_name": "quicksilver",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -23074,26 +23309,29 @@
           "address": "https://rpc-quicksilver.architectnodes.com",
           "isPrimary": false,
           "orderTested": 2,
-          "connectivityPassed": true,
+          "connectivityPassed": false,
           "corsPassed": false,
           "testResults": [
             {
               "test": "RPC CORS",
-              "url": "https://rpc-quicksilver.architectnodes.com/",
+              "url": null,
               "success": false,
-              "errorMessage": "CORS Policy: undefined"
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
             },
             {
               "test": "RPC WSS",
-              "url": "wss://rpc-quicksilver.architectnodes.com/websocket",
+              "url": null,
               "success": false,
-              "errorType": "WEBSOCKET_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
             },
             {
               "test": "RPC Endpoints",
               "url": "https://rpc-quicksilver.architectnodes.com/status",
-              "success": true
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -23217,7 +23455,7 @@
               "url": "https://quicksilver.rpc.kjnodes.com/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -23403,7 +23641,7 @@
               "url": "https://rpc.quicksilver.validatus.com/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -23550,33 +23788,9 @@
         },
         {
           "type": "rest",
-          "address": "https://rest-quicksilver.architectnodes.com",
-          "isPrimary": false,
-          "orderTested": 2,
-          "connectivityPassed": false,
-          "corsPassed": false,
-          "testResults": [
-            {
-              "test": "REST CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "REST Endpoints",
-              "url": "https://rest-quicksilver.architectnodes.com/cosmos/base/tendermint/v1beta1/node_info",
-              "success": false,
-              "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
-            }
-          ]
-        },
-        {
-          "type": "rest",
           "address": "https://quicksilver-api.lavenderfive.com:443",
           "isPrimary": false,
-          "orderTested": 3,
+          "orderTested": 2,
           "connectivityPassed": false,
           "corsPassed": false,
           "testResults": [
@@ -23600,7 +23814,7 @@
           "type": "rest",
           "address": "https://m-quicksilver.api.utsa.tech",
           "isPrimary": false,
-          "orderTested": 4,
+          "orderTested": 3,
           "connectivityPassed": false,
           "corsPassed": false,
           "testResults": [
@@ -23624,7 +23838,7 @@
           "type": "rest",
           "address": "https://quick.api.m.stavr.tech",
           "isPrimary": false,
-          "orderTested": 5,
+          "orderTested": 4,
           "connectivityPassed": false,
           "corsPassed": false,
           "testResults": [
@@ -23641,6 +23855,30 @@
               "success": false,
               "errorType": "HTTP_ERROR",
               "errorMessage": "Invalid response: 502"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://rest-quicksilver.architectnodes.com",
+          "isPrimary": false,
+          "orderTested": 5,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://rest-quicksilver.architectnodes.com/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -23784,7 +24022,7 @@
               "url": "https://api.quicksilver.validatus.com/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -25294,7 +25532,7 @@
     },
     {
       "chain_name": "axelar",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -25328,8 +25566,8 @@
               "url": "https://rpc-axelar.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:44.447188408Z",
-              "latestBlockHeight": 38779385
+              "latestBlockTime": "2026-12-06T14:36:24.522189432Z",
+              "latestBlockHeight": 38829797
             }
           ]
         },
@@ -25370,8 +25608,8 @@
           "url": "https://rpc-axelar.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:44.447188408Z",
-          "latestBlockHeight": 38779385
+          "latestBlockTime": "2026-12-06T14:36:24.522189432Z",
+          "latestBlockHeight": 38829797
         },
         {
           "test": "REST CORS",
@@ -25680,7 +25918,7 @@
     },
     {
       "chain_name": "gitopia",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -25745,8 +25983,8 @@
               "url": "https://gitopia.rpc.stakevillage.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:45.372428206Z",
-              "latestBlockHeight": 67392620
+              "latestBlockTime": "2026-12-06T14:36:26.268578752Z",
+              "latestBlockHeight": 67439190
             }
           ]
         },
@@ -26115,7 +26353,7 @@
               "url": "https://gitopia.api.kjnodes.com/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -26472,8 +26710,8 @@
           "url": "https://gitopia.rpc.stakevillage.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:45.372428206Z",
-          "latestBlockHeight": 67392620
+          "latestBlockTime": "2026-12-06T14:36:26.268578752Z",
+          "latestBlockHeight": 67439190
         },
         {
           "test": "REST CORS",
@@ -26497,7 +26735,7 @@
     },
     {
       "chain_name": "nolus",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -26562,8 +26800,8 @@
               "url": "https://rpc.nolus.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:42.552973498Z",
-              "latestBlockHeight": 29741554
+              "latestBlockTime": "2026-12-06T14:36:22.45735612Z",
+              "latestBlockHeight": 29785331
             }
           ]
         },
@@ -26628,8 +26866,8 @@
           "url": "https://rpc.nolus.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:42.552973498Z",
-          "latestBlockHeight": 29741554
+          "latestBlockTime": "2026-12-06T14:36:22.45735612Z",
+          "latestBlockHeight": 29785331
         },
         {
           "test": "REST CORS",
@@ -26649,7 +26887,7 @@
     },
     {
       "chain_name": "neutron",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -26683,8 +26921,8 @@
               "url": "https://rpc-neutron.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:39.050308456Z",
-              "latestBlockHeight": 62511815
+              "latestBlockTime": "2026-12-06T14:36:14.720361085Z",
+              "latestBlockHeight": 62524016
             }
           ]
         },
@@ -26725,8 +26963,8 @@
           "url": "https://rpc-neutron.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:39.050308456Z",
-          "latestBlockHeight": 62511815
+          "latestBlockTime": "2026-12-06T14:36:14.720361085Z",
+          "latestBlockHeight": 62524016
         },
         {
           "test": "REST CORS",
@@ -27465,7 +27703,7 @@
     },
     {
       "chain_name": "realio",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -28789,7 +29027,7 @@
     },
     {
       "chain_name": "archway",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -28823,8 +29061,8 @@
               "url": "https://rpc.mainnet.archway.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:40.010992722Z",
-              "latestBlockHeight": 18570441
+              "latestBlockTime": "2026-12-06T14:36:18.491911558Z",
+              "latestBlockHeight": 18585784
             }
           ]
         },
@@ -28865,8 +29103,8 @@
           "url": "https://rpc.mainnet.archway.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:40.010992722Z",
-          "latestBlockHeight": 18570441
+          "latestBlockTime": "2026-12-06T14:36:18.491911558Z",
+          "latestBlockHeight": 18585784
         },
         {
           "test": "REST CORS",
@@ -28886,7 +29124,7 @@
     },
     {
       "chain_name": "empowerchain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -28951,8 +29189,8 @@
               "url": "https://rpc-empowerchain.mzonder.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:39.278070654Z",
-              "latestBlockHeight": 20037486
+              "latestBlockTime": "2026-12-06T14:36:22.269169398Z",
+              "latestBlockHeight": 20054248
             }
           ]
         },
@@ -28992,7 +29230,7 @@
               "test": "REST CORS",
               "url": "https://empower.api.liveraven.net/",
               "success": false,
-              "errorMessage": "CORS Policy: undefined"
+              "errorType": "NETWORK_ERROR"
             },
             {
               "test": "REST Endpoints",
@@ -29276,8 +29514,8 @@
           "url": "https://rpc-empowerchain.mzonder.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:39.278070654Z",
-          "latestBlockHeight": 20037486
+          "latestBlockTime": "2026-12-06T14:36:22.269169398Z",
+          "latestBlockHeight": 20054248
         },
         {
           "test": "REST CORS",
@@ -29301,7 +29539,7 @@
     },
     {
       "chain_name": "kyve",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -29337,8 +29575,8 @@
               "url": "https://rpc-eu-1.kyve.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:39.366158727Z",
-              "latestBlockHeight": 20300763
+              "latestBlockTime": "2026-12-06T14:36:21.70171956Z",
+              "latestBlockHeight": 20316409
             }
           ]
         },
@@ -29367,8 +29605,8 @@
               "url": "https://rpc.kyve.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:44.906029605Z",
-              "latestBlockHeight": 20300764
+              "latestBlockTime": "2026-12-06T14:36:21.70171956Z",
+              "latestBlockHeight": 20316409
             }
           ]
         },
@@ -29395,8 +29633,8 @@
               "url": "https://kyve.ibs.team/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:44.906029605Z",
-              "latestBlockHeight": 20300764
+              "latestBlockTime": "2026-12-06T14:36:21.70171956Z",
+              "latestBlockHeight": 20316409
             }
           ]
         },
@@ -29437,8 +29675,8 @@
           "url": "https://kyve.ibs.team/rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:44.906029605Z",
-          "latestBlockHeight": 20300764
+          "latestBlockTime": "2026-12-06T14:36:21.70171956Z",
+          "latestBlockHeight": 20316409
         },
         {
           "test": "REST CORS",
@@ -29458,7 +29696,7 @@
     },
     {
       "chain_name": "sei",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -29578,7 +29816,7 @@
     },
     {
       "chain_name": "gateway",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -29614,8 +29852,8 @@
               "url": "https://wormchain-rpc.polkachu.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:47.92006256Z",
-              "latestBlockHeight": 22473027
+              "latestBlockTime": "2026-12-06T14:36:20.903803255Z",
+              "latestBlockHeight": 22488368
             }
           ]
         },
@@ -29721,8 +29959,8 @@
           "url": "https://wormchain-rpc.polkachu.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:47.92006256Z",
-          "latestBlockHeight": 22473027
+          "latestBlockTime": "2026-12-06T14:36:20.903803255Z",
+          "latestBlockHeight": 22488368
         },
         {
           "test": "REST CORS",
@@ -29743,7 +29981,7 @@
     },
     {
       "chain_name": "xpla",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -29777,8 +30015,8 @@
               "url": "https://dimension-rpc.xpla.dev/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:47.787937195Z",
-              "latestBlockHeight": 22543749
+              "latestBlockTime": "2026-12-06T14:36:22.629544924Z",
+              "latestBlockHeight": 22558566
             }
           ]
         },
@@ -29820,8 +30058,8 @@
           "url": "https://dimension-rpc.xpla.dev/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:47.787937195Z",
-          "latestBlockHeight": 22543749
+          "latestBlockTime": "2026-12-06T14:36:22.629544924Z",
+          "latestBlockHeight": 22558566
         },
         {
           "test": "REST CORS",
@@ -30881,7 +31119,7 @@
     },
     {
       "chain_name": "doravota",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -30915,8 +31153,8 @@
               "url": "https://vota-rpc.dorafactory.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:45.735985637Z",
-              "latestBlockHeight": 18561387
+              "latestBlockTime": "2026-12-06T14:36:24.556420175Z",
+              "latestBlockHeight": 18576709
             }
           ]
         },
@@ -30958,8 +31196,8 @@
           "url": "https://vota-rpc.dorafactory.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:45.735985637Z",
-          "latestBlockHeight": 18561387
+          "latestBlockTime": "2026-12-06T14:36:24.556420175Z",
+          "latestBlockHeight": 18576709
         },
         {
           "test": "REST CORS",
@@ -30980,7 +31218,7 @@
     },
     {
       "chain_name": "coreum",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -31014,8 +31252,8 @@
               "url": "https://rpc-01.mainnet-1.tx.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.071088343Z",
-              "latestBlockHeight": 96522461
+              "latestBlockTime": "2026-12-06T14:36:32.29147746Z",
+              "latestBlockHeight": 96647806
             }
           ]
         },
@@ -31056,8 +31294,8 @@
           "url": "https://rpc-01.mainnet-1.tx.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:54.071088343Z",
-          "latestBlockHeight": 96522461
+          "latestBlockTime": "2026-12-06T14:36:32.29147746Z",
+          "latestBlockHeight": 96647806
         },
         {
           "test": "REST CORS",
@@ -31077,7 +31315,7 @@
     },
     {
       "chain_name": "dydx",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -31114,8 +31352,8 @@
               "url": "https://dydx-rpc.polkachu.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.107700172Z",
-              "latestBlockHeight": 116686786
+              "latestBlockTime": "2026-12-06T14:36:32.123663628Z",
+              "latestBlockHeight": 116827347
             }
           ]
         },
@@ -31142,8 +31380,8 @@
               "url": "https://rpc.lavenderfive.com/dydx/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.817147609Z",
-              "latestBlockHeight": 116686787
+              "latestBlockTime": "2026-12-06T14:36:32.643669469Z",
+              "latestBlockHeight": 116827348
             }
           ]
         },
@@ -31185,8 +31423,8 @@
           "url": "https://rpc.lavenderfive.com/dydx/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:54.817147609Z",
-          "latestBlockHeight": 116686787
+          "latestBlockTime": "2026-12-06T14:36:32.643669469Z",
+          "latestBlockHeight": 116827348
         },
         {
           "test": "REST CORS",
@@ -31367,7 +31605,7 @@
     },
     {
       "chain_name": "nomic",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -31498,7 +31736,7 @@
               "url": "https://rpc.nomic.basementnodes.ca/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -32434,15 +32672,15 @@
     },
     {
       "chain_name": "qwoyn",
-      "validationDate": "2026-12-05T14:36:05.200Z",
-      "validationSuccess": true,
+      "validationDate": "2026-12-06T14:35:41.325Z",
+      "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
         "corsSuccess": false
       },
       "restStatus": {
-        "connectivitySuccess": true,
-        "corsSuccess": true
+        "connectivitySuccess": false,
+        "corsSuccess": false
       },
       "allTestedEndpoints": [
         {
@@ -32695,19 +32933,187 @@
           "address": "https://api.qwoyn.studio:443",
           "isPrimary": true,
           "orderTested": 0,
-          "connectivityPassed": true,
+          "connectivityPassed": false,
           "corsPassed": true,
           "testResults": [
             {
               "test": "REST CORS",
-              "url": "https://api.qwoyn.studio/",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://api.qwoyn.studio/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "Invalid response: 302"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://rest-qwoyn.theamsolutions.info:443",
+          "isPrimary": false,
+          "orderTested": 1,
+          "connectivityPassed": true,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": "https://rest-qwoyn.theamsolutions.info/",
               "success": false,
               "errorMessage": "CORS Policy: undefined"
             },
             {
               "test": "REST Endpoints",
-              "url": "https://api.qwoyn.studio/cosmos/base/tendermint/v1beta1/node_info",
+              "url": "https://rest-qwoyn.theamsolutions.info/cosmos/base/tendermint/v1beta1/node_info",
               "success": true
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://qwoyn-rest.staketab.org",
+          "isPrimary": false,
+          "orderTested": 2,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://qwoyn-rest.staketab.org/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "TIMEOUT",
+              "errorMessage": "Request timed out"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://qwoyn.api.m.stavr.tech",
+          "isPrimary": false,
+          "orderTested": 3,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://qwoyn.api.m.stavr.tech/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 502"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://qwoyn-rest-archive.staketab.org",
+          "isPrimary": false,
+          "orderTested": 4,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://qwoyn-rest-archive.staketab.org/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 502"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://rest.lavenderfive.com:443/qwoyn",
+          "isPrimary": false,
+          "orderTested": 5,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://rest.lavenderfive.com/qwoyn/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "HTTP_ERROR",
+              "errorMessage": "Invalid response: 503"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://api-qwoyn.mzonder.com",
+          "isPrimary": false,
+          "orderTested": 6,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://api-qwoyn.mzonder.com/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "getaddrinfo ENOTFOUND api-qwoyn.mzonder.com"
+            }
+          ]
+        },
+        {
+          "type": "rest",
+          "address": "https://lcd.qwoyn.bronbro.io:443",
+          "isPrimary": false,
+          "orderTested": 7,
+          "connectivityPassed": false,
+          "corsPassed": false,
+          "testResults": [
+            {
+              "test": "REST CORS",
+              "url": null,
+              "success": false,
+              "errorType": "SKIPPED",
+              "errorMessage": "Not tested: connectivity test failed"
+            },
+            {
+              "test": "REST Endpoints",
+              "url": "https://lcd.qwoyn.bronbro.io/cosmos/base/tendermint/v1beta1/node_info",
+              "success": false,
+              "errorType": "NETWORK_ERROR",
+              "errorMessage": "Hostname/IP does not match certificate's altnames: Host: lcd.qwoyn.bronbro.io. is not in the cert's altnames: DNS:api.gluceradisplay.co.uk"
             }
           ]
         }
@@ -32736,25 +33142,22 @@
         },
         {
           "test": "REST CORS",
-          "url": "https://api.qwoyn.studio/",
+          "url": null,
           "success": false,
-          "errorMessage": "CORS Policy: undefined"
+          "errorType": "SKIPPED",
+          "errorMessage": "Not tested: connectivity test failed"
         },
         {
           "test": "REST Endpoints",
-          "url": "https://api.qwoyn.studio/cosmos/base/tendermint/v1beta1/node_info",
-          "success": true
+          "url": "https://lcd.qwoyn.bronbro.io/cosmos/base/tendermint/v1beta1/node_info",
+          "success": false,
+          "errorType": "NETWORK_ERROR",
+          "errorMessage": "Hostname/IP does not match certificate's altnames: Host: lcd.qwoyn.bronbro.io. is not in the cert's altnames: DNS:api.gluceradisplay.co.uk"
         }
       ],
       "validatedEndpoints": {
         "rpcAddress": null,
-        "restAddress": "https://api.qwoyn.studio:443"
-      },
-      "backupUsed": {
-        "rpcEndpointIndex": 0,
-        "restEndpointIndex": 1,
-        "rpcAddress": null,
-        "restAddress": "https://api.qwoyn.studio:443"
+        "restAddress": null
       }
     },
     {
@@ -33923,7 +34326,7 @@
     },
     {
       "chain_name": "haqq",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -33957,8 +34360,8 @@
               "url": "https://rpc.tm.haqq.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:50.838826841Z",
-              "latestBlockHeight": 23521011
+              "latestBlockTime": "2026-12-06T14:36:23.745739637Z",
+              "latestBlockHeight": 23534859
             }
           ]
         },
@@ -34000,8 +34403,8 @@
           "url": "https://rpc.tm.haqq.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:50.838826841Z",
-          "latestBlockHeight": 23521011
+          "latestBlockTime": "2026-12-06T14:36:23.745739637Z",
+          "latestBlockHeight": 23534859
         },
         {
           "test": "REST CORS",
@@ -34119,7 +34522,7 @@
     },
     {
       "chain_name": "nyx",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34153,8 +34556,8 @@
               "url": "https://rpc.nymtech.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:51.026698955Z",
-              "latestBlockHeight": 26869955
+              "latestBlockTime": "2026-12-06T14:36:27.765631523Z",
+              "latestBlockHeight": 26885078
             }
           ]
         },
@@ -34196,8 +34599,8 @@
           "url": "https://rpc.nymtech.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:51.026698955Z",
-          "latestBlockHeight": 26869955
+          "latestBlockTime": "2026-12-06T14:36:27.765631523Z",
+          "latestBlockHeight": 26885078
         },
         {
           "test": "REST CORS",
@@ -34218,7 +34621,7 @@
     },
     {
       "chain_name": "dymension",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34252,8 +34655,8 @@
               "url": "https://rpc.dymension.nodestake.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:51.990886184Z",
-              "latestBlockHeight": 24842138
+              "latestBlockTime": "2026-12-06T14:36:32.469248642Z",
+              "latestBlockHeight": 24855960
             }
           ]
         },
@@ -34295,8 +34698,8 @@
           "url": "https://rpc.dymension.nodestake.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:51.990886184Z",
-          "latestBlockHeight": 24842138
+          "latestBlockTime": "2026-12-06T14:36:32.469248642Z",
+          "latestBlockHeight": 24855960
         },
         {
           "test": "REST CORS",
@@ -34317,7 +34720,7 @@
     },
     {
       "chain_name": "humans",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34355,7 +34758,7 @@
               "url": "https://rpc.humans.nodestake.top/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -34382,8 +34785,8 @@
               "url": "https://rpc.humans.nodestake.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:49.484481934Z",
-              "latestBlockHeight": 19341814
+              "latestBlockTime": "2026-12-06T14:36:26.643522394Z",
+              "latestBlockHeight": 19357112
             }
           ]
         },
@@ -34407,7 +34810,7 @@
               "url": "https://api.humans.nodestake.top/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -34448,8 +34851,8 @@
           "url": "https://rpc.humans.nodestake.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:49.484481934Z",
-          "latestBlockHeight": 19341814
+          "latestBlockTime": "2026-12-06T14:36:26.643522394Z",
+          "latestBlockHeight": 19357112
         },
         {
           "test": "REST CORS",
@@ -34576,7 +34979,7 @@
     },
     {
       "chain_name": "chain4energy",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34610,8 +35013,8 @@
               "url": "https://rpc.c4e.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:47.83473085Z",
-              "latestBlockHeight": 22146186
+              "latestBlockTime": "2026-12-06T14:36:25.420300043Z",
+              "latestBlockHeight": 22159881
             }
           ]
         },
@@ -34652,8 +35055,8 @@
           "url": "https://rpc.c4e.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:47.83473085Z",
-          "latestBlockHeight": 22146186
+          "latestBlockTime": "2026-12-06T14:36:25.420300043Z",
+          "latestBlockHeight": 22159881
         },
         {
           "test": "REST CORS",
@@ -34856,7 +35259,7 @@
     },
     {
       "chain_name": "aioz",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34890,8 +35293,8 @@
               "url": "https://rpc-dataseed.aioz.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:49.793260045Z",
-              "latestBlockHeight": 26398447
+              "latestBlockTime": "2026-12-06T14:36:27.866934165Z",
+              "latestBlockHeight": 26413087
             }
           ]
         },
@@ -34933,8 +35336,8 @@
           "url": "https://rpc-dataseed.aioz.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:49.793260045Z",
-          "latestBlockHeight": 26398447
+          "latestBlockTime": "2026-12-06T14:36:27.866934165Z",
+          "latestBlockHeight": 26413087
         },
         {
           "test": "REST CORS",
@@ -34955,7 +35358,7 @@
     },
     {
       "chain_name": "nibiru",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -34989,8 +35392,8 @@
               "url": "https://rpc.nibiru.fi/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.691804827Z",
-              "latestBlockHeight": 51439716
+              "latestBlockTime": "2026-12-06T14:36:34.03194851Z",
+              "latestBlockHeight": 51532027
             }
           ]
         },
@@ -35031,8 +35434,8 @@
           "url": "https://rpc.nibiru.fi/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:54.691804827Z",
-          "latestBlockHeight": 51439716
+          "latestBlockTime": "2026-12-06T14:36:34.03194851Z",
+          "latestBlockHeight": 51532027
         },
         {
           "test": "REST CORS",
@@ -35638,7 +36041,7 @@
     },
     {
       "chain_name": "saga",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -35672,8 +36075,8 @@
               "url": "https://rpc-saga.keplr.app/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:49.777812396Z",
-              "latestBlockHeight": 14849208
+              "latestBlockTime": "2026-12-06T14:36:29.179008817Z",
+              "latestBlockHeight": 14864446
             }
           ]
         },
@@ -35714,8 +36117,8 @@
           "url": "https://rpc-saga.keplr.app/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:49.777812396Z",
-          "latestBlockHeight": 14849208
+          "latestBlockTime": "2026-12-06T14:36:29.179008817Z",
+          "latestBlockHeight": 14864446
         },
         {
           "test": "REST CORS",
@@ -35735,7 +36138,7 @@
     },
     {
       "chain_name": "shido",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -35800,8 +36203,8 @@
               "url": "https://rpc.shidoscan.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:03.207683786Z",
-              "latestBlockHeight": 49886683
+              "latestBlockTime": "2026-12-06T14:36:40.818865877Z",
+              "latestBlockHeight": 49985605
             }
           ]
         },
@@ -35867,8 +36270,8 @@
           "url": "https://rpc.shidoscan.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:03.207683786Z",
-          "latestBlockHeight": 49886683
+          "latestBlockTime": "2026-12-06T14:36:40.818865877Z",
+          "latestBlockHeight": 49985605
         },
         {
           "test": "REST CORS",
@@ -35889,7 +36292,7 @@
     },
     {
       "chain_name": "cifer",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -35925,8 +36328,8 @@
               "url": "https://cif_node.cifer.ai/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:58.02989088Z",
-              "latestBlockHeight": 32766063
+              "latestBlockTime": "2026-12-06T14:36:36.731258752Z",
+              "latestBlockHeight": 32848671
             }
           ]
         },
@@ -35953,8 +36356,8 @@
               "url": "https://rpc.cifer.ai/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:59.08915142Z",
-              "latestBlockHeight": 32766064
+              "latestBlockTime": "2026-12-06T14:36:37.777964397Z",
+              "latestBlockHeight": 32848672
             }
           ]
         },
@@ -35996,8 +36399,8 @@
           "url": "https://rpc.cifer.ai/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:59.08915142Z",
-          "latestBlockHeight": 32766064
+          "latestBlockTime": "2026-12-06T14:36:37.777964397Z",
+          "latestBlockHeight": 32848672
         },
         {
           "test": "REST CORS",
@@ -36018,7 +36421,7 @@
     },
     {
       "chain_name": "seda",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -36055,8 +36458,8 @@
               "url": "https://rpc.mainnet.seda.xyz/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:48.068585482Z",
-              "latestBlockHeight": 10075306
+              "latestBlockTime": "2026-12-06T14:36:25.688630426Z",
+              "latestBlockHeight": 10085935
             }
           ]
         },
@@ -36086,8 +36489,8 @@
               "url": "https://rpc.mainnet.seda.xyz/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:48.068585482Z",
-              "latestBlockHeight": 10075306
+              "latestBlockTime": "2026-12-06T14:36:25.688630426Z",
+              "latestBlockHeight": 10085935
             }
           ]
         },
@@ -36114,8 +36517,8 @@
               "url": "https://seda.rpc.cumulo.org.es/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:48.068585482Z",
-              "latestBlockHeight": 10075306
+              "latestBlockTime": "2026-12-06T14:36:25.688630426Z",
+              "latestBlockHeight": 10085935
             }
           ]
         },
@@ -36157,8 +36560,8 @@
           "url": "https://seda.rpc.cumulo.org.es/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:48.068585482Z",
-          "latestBlockHeight": 10075306
+          "latestBlockTime": "2026-12-06T14:36:25.688630426Z",
+          "latestBlockHeight": 10085935
         },
         {
           "test": "REST CORS",
@@ -36179,7 +36582,7 @@
     },
     {
       "chain_name": "neutaro",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -36213,8 +36616,8 @@
               "url": "https://rpc2.neutaro.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:51.439462431Z",
-              "latestBlockHeight": 18313903
+              "latestBlockTime": "2026-12-06T14:36:31.425211244Z",
+              "latestBlockHeight": 18329274
             }
           ]
         },
@@ -36255,8 +36658,8 @@
           "url": "https://rpc2.neutaro.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:51.439462431Z",
-          "latestBlockHeight": 18313903
+          "latestBlockTime": "2026-12-06T14:36:31.425211244Z",
+          "latestBlockHeight": 18329274
         },
         {
           "test": "REST CORS",
@@ -36276,7 +36679,7 @@
     },
     {
       "chain_name": "firmachain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -36310,8 +36713,8 @@
               "url": "https://lcd-mainnet.firmachain.dev:26657/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.700464016Z",
-              "latestBlockHeight": 26390853
+              "latestBlockTime": "2026-12-06T14:36:31.712236829Z",
+              "latestBlockHeight": 26405978
             }
           ]
         },
@@ -36353,8 +36756,8 @@
           "url": "https://lcd-mainnet.firmachain.dev:26657/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:54.700464016Z",
-          "latestBlockHeight": 26390853
+          "latestBlockTime": "2026-12-06T14:36:31.712236829Z",
+          "latestBlockHeight": 26405978
         },
         {
           "test": "REST CORS",
@@ -36375,7 +36778,7 @@
     },
     {
       "chain_name": "lava",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -36411,8 +36814,8 @@
               "url": "https://lava-rpc.w3coins.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:40.110881014Z",
-              "latestBlockHeight": 6403423
+              "latestBlockTime": "2026-12-06T14:36:20.424944955Z",
+              "latestBlockHeight": 6410174
             }
           ]
         },
@@ -36439,8 +36842,8 @@
               "url": "https://lava.tendermintrpc.lava.build/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:45.629785427Z",
-              "latestBlockHeight": 6403424
+              "latestBlockTime": "2026-12-06T14:36:20.424944955Z",
+              "latestBlockHeight": 6410174
             }
           ]
         },
@@ -36481,8 +36884,8 @@
           "url": "https://lava.tendermintrpc.lava.build/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:45.629785427Z",
-          "latestBlockHeight": 6403424
+          "latestBlockTime": "2026-12-06T14:36:20.424944955Z",
+          "latestBlockHeight": 6410174
         },
         {
           "test": "REST CORS",
@@ -36905,7 +37308,7 @@
     },
     {
       "chain_name": "andromeda",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -36974,7 +37377,7 @@
               "url": "https://andromeda.rpc.kjnodes.com/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -37239,7 +37642,7 @@
               "url": "https://andromeda.api.kjnodes.com/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
             }
           ]
         },
@@ -37586,7 +37989,7 @@
     },
     {
       "chain_name": "stratos",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -38264,7 +38667,7 @@
     },
     {
       "chain_name": "mantrachain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -38298,8 +38701,8 @@
               "url": "https://rpc.mantrachain.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:57.072806534Z",
-              "latestBlockHeight": 20227940
+              "latestBlockTime": "2026-12-06T14:36:37.532708711Z",
+              "latestBlockHeight": 20255013
             }
           ]
         },
@@ -38340,8 +38743,8 @@
           "url": "https://rpc.mantrachain.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:57.072806534Z",
-          "latestBlockHeight": 20227940
+          "latestBlockTime": "2026-12-06T14:36:37.532708711Z",
+          "latestBlockHeight": 20255013
         },
         {
           "test": "REST CORS",
@@ -38361,7 +38764,7 @@
     },
     {
       "chain_name": "atomone",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -38395,8 +38798,8 @@
               "url": "https://atomone-rpc.allinbits.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:55.072643051Z",
-              "latestBlockHeight": 11579257
+              "latestBlockTime": "2026-12-06T14:36:33.229444738Z",
+              "latestBlockHeight": 11594211
             }
           ]
         },
@@ -38437,8 +38840,8 @@
           "url": "https://atomone-rpc.allinbits.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:55.072643051Z",
-          "latestBlockHeight": 11579257
+          "latestBlockTime": "2026-12-06T14:36:33.229444738Z",
+          "latestBlockHeight": 11594211
         },
         {
           "test": "REST CORS",
@@ -38694,7 +39097,7 @@
     },
     {
       "chain_name": "dungeon",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -38759,8 +39162,8 @@
               "url": "https://rpc.dungeongames.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:01.575613992Z",
-              "latestBlockHeight": 24170068
+              "latestBlockTime": "2026-12-06T14:36:39.757959759Z",
+              "latestBlockHeight": 24218014
             }
           ]
         },
@@ -38825,8 +39228,8 @@
           "url": "https://rpc.dungeongames.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:01.575613992Z",
-          "latestBlockHeight": 24170068
+          "latestBlockTime": "2026-12-06T14:36:39.757959759Z",
+          "latestBlockHeight": 24218014
         },
         {
           "test": "REST CORS",
@@ -39165,7 +39568,7 @@
     },
     {
       "chain_name": "xion",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -39199,8 +39602,8 @@
               "url": "https://rpc.xion-mainnet-1.burnt.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.122524305Z",
-              "latestBlockHeight": 26469819
+              "latestBlockTime": "2026-12-06T14:36:39.262906186Z",
+              "latestBlockHeight": 26519690
             }
           ]
         },
@@ -39241,8 +39644,8 @@
           "url": "https://rpc.xion-mainnet-1.burnt.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.122524305Z",
-          "latestBlockHeight": 26469819
+          "latestBlockTime": "2026-12-06T14:36:39.262906186Z",
+          "latestBlockHeight": 26519690
         },
         {
           "test": "REST CORS",
@@ -39793,7 +40196,7 @@
     },
     {
       "chain_name": "aaronetwork",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -41585,7 +41988,7 @@
     },
     {
       "chain_name": "babylon",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -41621,8 +42024,8 @@
               "url": "https://babylon-rpc.polkachu.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:57.016976347Z",
-              "latestBlockHeight": 5252484
+              "latestBlockTime": "2026-12-06T14:36:30.174987951Z",
+              "latestBlockHeight": 5261531
             }
           ]
         },
@@ -41649,8 +42052,8 @@
               "url": "https://babylon-rpc.publicnode.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:57.016976347Z",
-              "latestBlockHeight": 5252484
+              "latestBlockTime": "2026-12-06T14:36:30.174987951Z",
+              "latestBlockHeight": 5261531
             }
           ]
         },
@@ -41692,8 +42095,8 @@
           "url": "https://babylon-rpc.publicnode.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:57.016976347Z",
-          "latestBlockHeight": 5252484
+          "latestBlockTime": "2026-12-06T14:36:30.174987951Z",
+          "latestBlockHeight": 5261531
         },
         {
           "test": "REST CORS",
@@ -41714,7 +42117,7 @@
     },
     {
       "chain_name": "initia",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -41748,8 +42151,8 @@
               "url": "https://rpc.initia.xyz/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:58.359433621Z",
-              "latestBlockHeight": 24278115
+              "latestBlockTime": "2026-12-06T14:36:37.129080431Z",
+              "latestBlockHeight": 24316069
             }
           ]
         },
@@ -41790,8 +42193,8 @@
           "url": "https://rpc.initia.xyz/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:58.359433621Z",
-          "latestBlockHeight": 24278115
+          "latestBlockTime": "2026-12-06T14:36:37.129080431Z",
+          "latestBlockHeight": 24316069
         },
         {
           "test": "REST CORS",
@@ -41971,7 +42374,7 @@
     },
     {
       "chain_name": "arkeo",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42005,8 +42408,8 @@
               "url": "https://rpc-seed.arkeo.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:55.287348151Z",
-              "latestBlockHeight": 9153743
+              "latestBlockTime": "2026-12-06T14:36:30.990782636Z",
+              "latestBlockHeight": 9168791
             }
           ]
         },
@@ -42048,8 +42451,8 @@
           "url": "https://rpc-seed.arkeo.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:55.287348151Z",
-          "latestBlockHeight": 9153743
+          "latestBlockTime": "2026-12-06T14:36:30.990782636Z",
+          "latestBlockHeight": 9168791
         },
         {
           "test": "REST CORS",
@@ -42070,7 +42473,7 @@
     },
     {
       "chain_name": "bitbadges",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42104,8 +42507,8 @@
               "url": "https://rpc.bitbadges.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:55.239980826Z",
-              "latestBlockHeight": 13465316
+              "latestBlockTime": "2026-12-06T14:36:29.835138024Z",
+              "latestBlockHeight": 13479353
             }
           ]
         },
@@ -42146,8 +42549,8 @@
           "url": "https://rpc.bitbadges.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:55.239980826Z",
-          "latestBlockHeight": 13465316
+          "latestBlockTime": "2026-12-06T14:36:29.835138024Z",
+          "latestBlockHeight": 13479353
         },
         {
           "test": "REST CORS",
@@ -42167,7 +42570,7 @@
     },
     {
       "chain_name": "xrplevm",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42201,8 +42604,8 @@
               "url": "https://cosmos-rpc.xrplevm.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:55.218997614Z",
-              "latestBlockHeight": 8919186
+              "latestBlockTime": "2026-12-06T14:36:32.773996975Z",
+              "latestBlockHeight": 8934261
             }
           ]
         },
@@ -42244,8 +42647,8 @@
           "url": "https://cosmos-rpc.xrplevm.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:55.218997614Z",
-          "latestBlockHeight": 8919186
+          "latestBlockTime": "2026-12-06T14:36:32.773996975Z",
+          "latestBlockHeight": 8934261
         },
         {
           "test": "REST CORS",
@@ -42266,7 +42669,7 @@
     },
     {
       "chain_name": "taketitan",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42300,8 +42703,8 @@
               "url": "https://rpc.taketitan.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:55.937957298Z",
-              "latestBlockHeight": 8541580
+              "latestBlockTime": "2026-12-06T14:36:35.349059753Z",
+              "latestBlockHeight": 8558722
             }
           ]
         },
@@ -42343,8 +42746,8 @@
           "url": "https://rpc.taketitan.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:55.937957298Z",
-          "latestBlockHeight": 8541580
+          "latestBlockTime": "2026-12-06T14:36:35.349059753Z",
+          "latestBlockHeight": 8558722
         },
         {
           "test": "REST CORS",
@@ -42365,7 +42768,7 @@
     },
     {
       "chain_name": "hippoprotocol",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42399,8 +42802,8 @@
               "url": "https://rpc.hippo-protocol.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:54.175556461Z",
-              "latestBlockHeight": 8281611
+              "latestBlockTime": "2026-12-06T14:36:32.303751978Z",
+              "latestBlockHeight": 8295834
             }
           ]
         },
@@ -42441,8 +42844,8 @@
           "url": "https://rpc.hippo-protocol.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:54.175556461Z",
-          "latestBlockHeight": 8281611
+          "latestBlockTime": "2026-12-06T14:36:32.303751978Z",
+          "latestBlockHeight": 8295834
         },
         {
           "test": "REST CORS",
@@ -42462,7 +42865,7 @@
     },
     {
       "chain_name": "qfs",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42496,8 +42899,8 @@
               "url": "https://rpc.qfsone.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:57.098482516Z",
-              "latestBlockHeight": 8541108
+              "latestBlockTime": "2026-12-06T14:36:37.947529084Z",
+              "latestBlockHeight": 8558250
             }
           ]
         },
@@ -42539,8 +42942,8 @@
           "url": "https://rpc.qfsone.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:57.098482516Z",
-          "latestBlockHeight": 8541108
+          "latestBlockTime": "2026-12-06T14:36:37.947529084Z",
+          "latestBlockHeight": 8558250
         },
         {
           "test": "REST CORS",
@@ -42561,7 +42964,7 @@
     },
     {
       "chain_name": "mtgbp",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -42595,8 +42998,8 @@
               "url": "https://rpc.mtgbp.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:56.45434068Z",
-              "latestBlockHeight": 8541283
+              "latestBlockTime": "2026-12-06T14:36:35.67180087Z",
+              "latestBlockHeight": 8558425
             }
           ]
         },
@@ -42638,8 +43041,8 @@
           "url": "https://rpc.mtgbp.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:56.45434068Z",
-          "latestBlockHeight": 8541283
+          "latestBlockTime": "2026-12-06T14:36:35.67180087Z",
+          "latestBlockHeight": 8558425
         },
         {
           "test": "REST CORS",
@@ -42660,7 +43063,7 @@
     },
     {
       "chain_name": "symphony",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -43046,7 +43449,7 @@
     },
     {
       "chain_name": "manifest",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -43080,8 +43483,8 @@
               "url": "https://rpc.manifest.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:59.447062807Z",
-              "latestBlockHeight": 9797827
+              "latestBlockTime": "2026-12-06T14:36:37.613655608Z",
+              "latestBlockHeight": 9813574
             }
           ]
         },
@@ -43122,8 +43525,8 @@
           "url": "https://rpc.manifest.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:59.447062807Z",
-          "latestBlockHeight": 9797827
+          "latestBlockTime": "2026-12-06T14:36:37.613655608Z",
+          "latestBlockHeight": 9813574
         },
         {
           "test": "REST CORS",
@@ -43250,7 +43653,7 @@
     },
     {
       "chain_name": "sunrise",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -43502,7 +43905,7 @@
               "url": "https://rpc.sunrise.nodestake.org/status",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -44315,7 +44718,7 @@
               "url": "https://api.sunrise.nodestake.org/cosmos/base/tendermint/v1beta1/node_info",
               "success": false,
               "errorType": "NETWORK_ERROR",
-              "errorMessage": "write EPROTO C05C8EB5D97B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+              "errorMessage": "write EPROTO C0BC907143700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
             }
           ]
         },
@@ -44868,7 +45271,7 @@
     },
     {
       "chain_name": "lumera",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -44903,8 +45306,8 @@
               "url": "https://rpc.lumera.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:56.153729763Z",
-              "latestBlockHeight": 8154548
+              "latestBlockTime": "2026-12-06T14:36:36.842181913Z",
+              "latestBlockHeight": 8169798
             }
           ]
         },
@@ -44947,8 +45350,8 @@
           "url": "https://rpc.lumera.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:56.153729763Z",
-          "latestBlockHeight": 8154548
+          "latestBlockTime": "2026-12-06T14:36:36.842181913Z",
+          "latestBlockHeight": 8169798
         },
         {
           "test": "REST CORS",
@@ -44969,7 +45372,7 @@
     },
     {
       "chain_name": "optio",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -45003,8 +45406,8 @@
               "url": "https://rpc.optio.zone/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:35:17.590337827Z",
-              "latestBlockHeight": 1035500
+              "latestBlockTime": "2026-12-06T14:35:35.659182881Z",
+              "latestBlockHeight": 1036924
             }
           ]
         },
@@ -45046,8 +45449,8 @@
           "url": "https://rpc.optio.zone/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:35:17.590337827Z",
-          "latestBlockHeight": 1035500
+          "latestBlockTime": "2026-12-06T14:35:35.659182881Z",
+          "latestBlockHeight": 1036924
         },
         {
           "test": "REST CORS",
@@ -45068,7 +45471,7 @@
     },
     {
       "chain_name": "ethereum",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45106,7 +45509,7 @@
     },
     {
       "chain_name": "composablepolkadot",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45125,7 +45528,7 @@
     },
     {
       "chain_name": "solana",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45144,7 +45547,7 @@
     },
     {
       "chain_name": "nim",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45255,7 +45658,7 @@
     },
     {
       "chain_name": "mande",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45366,7 +45769,7 @@
     },
     {
       "chain_name": "penumbra",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45385,7 +45788,7 @@
     },
     {
       "chain_name": "tron",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45404,7 +45807,7 @@
     },
     {
       "chain_name": "unicorn",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45423,7 +45826,7 @@
     },
     {
       "chain_name": "ton",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45442,7 +45845,7 @@
     },
     {
       "chain_name": "rootstock",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45461,7 +45864,7 @@
     },
     {
       "chain_name": "lombardledger",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45480,7 +45883,7 @@
     },
     {
       "chain_name": "namada",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -45499,7 +45902,7 @@
     },
     {
       "chain_name": "epix",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -45533,8 +45936,8 @@
               "url": "https://rpc.epix.zone/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:58.848740952Z",
-              "latestBlockHeight": 6853419
+              "latestBlockTime": "2026-12-06T14:36:37.537565966Z",
+              "latestBlockHeight": 6868718
             }
           ]
         },
@@ -45575,8 +45978,8 @@
           "url": "https://rpc.epix.zone/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:58.848740952Z",
-          "latestBlockHeight": 6853419
+          "latestBlockTime": "2026-12-06T14:36:37.537565966Z",
+          "latestBlockHeight": 6868718
         },
         {
           "test": "REST CORS",
@@ -45596,7 +45999,7 @@
     },
     {
       "chain_name": "aura",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -45630,8 +46033,8 @@
               "url": "https://rpc.aura.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:57.870709082Z",
-              "latestBlockHeight": 20651770
+              "latestBlockTime": "2026-12-06T14:36:39.689627929Z",
+              "latestBlockHeight": 20667518
             }
           ]
         },
@@ -45672,8 +46075,8 @@
           "url": "https://rpc.aura.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:57.870709082Z",
-          "latestBlockHeight": 20651770
+          "latestBlockTime": "2026-12-06T14:36:39.689627929Z",
+          "latestBlockHeight": 20667518
         },
         {
           "test": "REST CORS",
@@ -45907,7 +46310,7 @@
     },
     {
       "chain_name": "paxi",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -45941,8 +46344,8 @@
               "url": "https://mainnet-rpc.paxinet.io/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:02.718412548Z",
-              "latestBlockHeight": 9439727
+              "latestBlockTime": "2026-12-06T14:36:40.550881702Z",
+              "latestBlockHeight": 9458834
             }
           ]
         },
@@ -45983,8 +46386,8 @@
           "url": "https://mainnet-rpc.paxinet.io/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:02.718412548Z",
-          "latestBlockHeight": 9439727
+          "latestBlockTime": "2026-12-06T14:36:40.550881702Z",
+          "latestBlockHeight": 9458834
         },
         {
           "test": "REST CORS",
@@ -46429,7 +46832,7 @@
     },
     {
       "chain_name": "shareledger",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -46463,8 +46866,8 @@
               "url": "https://rpc.explorer.shareri.ng/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.742188658Z",
-              "latestBlockHeight": 29913453
+              "latestBlockTime": "2026-12-06T14:36:33.755467109Z",
+              "latestBlockHeight": 29928316
             }
           ]
         },
@@ -46506,8 +46909,8 @@
           "url": "https://rpc.explorer.shareri.ng/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.742188658Z",
-          "latestBlockHeight": 29913453
+          "latestBlockTime": "2026-12-06T14:36:33.755467109Z",
+          "latestBlockHeight": 29928316
         },
         {
           "test": "REST CORS",
@@ -46528,7 +46931,7 @@
     },
     {
       "chain_name": "mirage",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -46563,8 +46966,8 @@
               "url": "https://mirage.talk/chain/rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:01.357697755Z",
-              "latestBlockHeight": 9614477
+              "latestBlockTime": "2026-12-06T14:36:38.64758551Z",
+              "latestBlockHeight": 9639336
             }
           ]
         },
@@ -46607,8 +47010,8 @@
           "url": "https://mirage.talk/chain/rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:01.357697755Z",
-          "latestBlockHeight": 9614477
+          "latestBlockTime": "2026-12-06T14:36:38.64758551Z",
+          "latestBlockHeight": 9639336
         },
         {
           "test": "REST CORS",
@@ -46629,7 +47032,7 @@
     },
     {
       "chain_name": "divine",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -46663,8 +47066,8 @@
               "url": "https://rpc-mainnet.divineray.ca/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:56.838144282Z",
-              "latestBlockHeight": 4170941
+              "latestBlockTime": "2026-12-06T14:36:33.345221143Z",
+              "latestBlockHeight": 4185273
             }
           ]
         },
@@ -46705,8 +47108,8 @@
           "url": "https://rpc-mainnet.divineray.ca/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:56.838144282Z",
-          "latestBlockHeight": 4170941
+          "latestBlockTime": "2026-12-06T14:36:33.345221143Z",
+          "latestBlockHeight": 4185273
         },
         {
           "test": "REST CORS",
@@ -46833,7 +47236,7 @@
     },
     {
       "chain_name": "gnodi",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -46898,8 +47301,8 @@
               "url": "https://rpc.gnodipowered.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:24.618211347Z",
-              "latestBlockHeight": 961943
+              "latestBlockTime": "2026-12-06T14:36:00.43923607Z",
+              "latestBlockHeight": 964830
             }
           ]
         },
@@ -46965,8 +47368,8 @@
           "url": "https://rpc.gnodipowered.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:24.618211347Z",
-          "latestBlockHeight": 961943
+          "latestBlockTime": "2026-12-06T14:36:00.43923607Z",
+          "latestBlockHeight": 964830
         },
         {
           "test": "REST CORS",
@@ -46987,7 +47390,7 @@
     },
     {
       "chain_name": "lumen",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47021,8 +47424,8 @@
               "url": "https://lumen-rpc.linknode.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.887495254Z",
-              "latestBlockHeight": 6015037
+              "latestBlockTime": "2026-12-06T14:36:37.903969581Z",
+              "latestBlockHeight": 6031267
             }
           ]
         },
@@ -47064,8 +47467,8 @@
           "url": "https://lumen-rpc.linknode.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.887495254Z",
-          "latestBlockHeight": 6015037
+          "latestBlockTime": "2026-12-06T14:36:37.903969581Z",
+          "latestBlockHeight": 6031267
         },
         {
           "test": "REST CORS",
@@ -47086,7 +47489,7 @@
     },
     {
       "chain_name": "qie",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47102,88 +47505,27 @@
           "address": "https://rpc.qie.digital",
           "isPrimary": true,
           "orderTested": 0,
-          "connectivityPassed": false,
-          "corsPassed": true,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://rpc.qie.digital/status",
-              "success": false,
-              "errorType": "TIMEOUT",
-              "errorMessage": "Request timed out"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://tendermint.qie.digital",
-          "isPrimary": true,
-          "orderTested": 1,
-          "connectivityPassed": false,
-          "corsPassed": true,
-          "testResults": [
-            {
-              "test": "RPC CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC WSS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "RPC Endpoints",
-              "url": "https://tendermint.qie.digital/status",
-              "success": false,
-              "errorType": "TIMEOUT",
-              "errorMessage": "Request timed out"
-            }
-          ]
-        },
-        {
-          "type": "rpc",
-          "address": "https://rpc.nodesafe-app.xyz/qie/",
-          "isPrimary": false,
-          "orderTested": 2,
           "connectivityPassed": true,
           "corsPassed": true,
           "testResults": [
             {
               "test": "RPC CORS",
-              "url": "https://rpc.nodesafe-app.xyz/qie",
-              "success": true
+              "url": "https://rpc.qie.digital/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
             },
             {
               "test": "RPC WSS",
-              "url": "wss://rpc.nodesafe-app.xyz/qie/websocket",
+              "url": "wss://rpc.qie.digital/websocket",
               "success": true
             },
             {
               "test": "RPC Endpoints",
-              "url": "https://rpc.nodesafe-app.xyz/qie/status",
+              "url": "https://rpc.qie.digital/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:13.036273073Z",
-              "latestBlockHeight": 12388499
+              "latestBlockTime": "2026-12-06T14:36:40.591128199Z",
+              "latestBlockHeight": 12412353
             }
           ]
         },
@@ -47192,41 +47534,18 @@
           "address": "https://api.qie.digital",
           "isPrimary": true,
           "orderTested": 0,
-          "connectivityPassed": false,
-          "corsPassed": true,
-          "testResults": [
-            {
-              "test": "REST CORS",
-              "url": null,
-              "success": false,
-              "errorType": "SKIPPED",
-              "errorMessage": "Not tested: connectivity test failed"
-            },
-            {
-              "test": "REST Endpoints",
-              "url": "https://api.qie.digital/cosmos/base/tendermint/v1beta1/node_info",
-              "success": false,
-              "errorType": "TIMEOUT",
-              "errorMessage": "Request timed out"
-            }
-          ]
-        },
-        {
-          "type": "rest",
-          "address": "https://api.nodesafe-app.xyz/qie",
-          "isPrimary": false,
-          "orderTested": 1,
           "connectivityPassed": true,
           "corsPassed": true,
           "testResults": [
             {
               "test": "REST CORS",
-              "url": "https://api.nodesafe-app.xyz/qie",
-              "success": true
+              "url": "https://api.qie.digital/",
+              "success": false,
+              "errorMessage": "CORS Policy: undefined"
             },
             {
               "test": "REST Endpoints",
-              "url": "https://api.nodesafe-app.xyz/qie/cosmos/base/tendermint/v1beta1/node_info",
+              "url": "https://api.qie.digital/cosmos/base/tendermint/v1beta1/node_info",
               "success": true
             }
           ]
@@ -47235,47 +47554,49 @@
       "validationResults": [
         {
           "test": "RPC CORS",
-          "url": "https://rpc.nodesafe-app.xyz/qie",
-          "success": true
+          "url": "https://rpc.qie.digital/",
+          "success": false,
+          "errorMessage": "CORS Policy: undefined"
         },
         {
           "test": "RPC WSS",
-          "url": "wss://rpc.nodesafe-app.xyz/qie/websocket",
+          "url": "wss://rpc.qie.digital/websocket",
           "success": true
         },
         {
           "test": "RPC Endpoints",
-          "url": "https://rpc.nodesafe-app.xyz/qie/status",
+          "url": "https://rpc.qie.digital/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:13.036273073Z",
-          "latestBlockHeight": 12388499
+          "latestBlockTime": "2026-12-06T14:36:40.591128199Z",
+          "latestBlockHeight": 12412353
         },
         {
           "test": "REST CORS",
-          "url": "https://api.nodesafe-app.xyz/qie",
-          "success": true
+          "url": "https://api.qie.digital/",
+          "success": false,
+          "errorMessage": "CORS Policy: undefined"
         },
         {
           "test": "REST Endpoints",
-          "url": "https://api.nodesafe-app.xyz/qie/cosmos/base/tendermint/v1beta1/node_info",
+          "url": "https://api.qie.digital/cosmos/base/tendermint/v1beta1/node_info",
           "success": true
         }
       ],
       "validatedEndpoints": {
-        "rpcAddress": "https://rpc.nodesafe-app.xyz/qie/",
-        "restAddress": "https://api.nodesafe-app.xyz/qie"
+        "rpcAddress": "https://rpc.qie.digital",
+        "restAddress": "https://api.qie.digital"
       },
       "backupUsed": {
-        "rpcEndpointIndex": 2,
+        "rpcEndpointIndex": 1,
         "restEndpointIndex": 1,
-        "rpcAddress": "https://rpc.nodesafe-app.xyz/qie/",
-        "restAddress": "https://api.nodesafe-app.xyz/qie"
+        "rpcAddress": "https://rpc.qie.digital",
+        "restAddress": "https://api.qie.digital"
       }
     },
     {
       "chain_name": "hazinachain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47309,8 +47630,8 @@
               "url": "https://rpc.hazinachain.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.476622589Z",
-              "latestBlockHeight": 1404970
+              "latestBlockTime": "2026-12-06T14:36:37.989319329Z",
+              "latestBlockHeight": 1422196
             }
           ]
         },
@@ -47352,8 +47673,8 @@
           "url": "https://rpc.hazinachain.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.476622589Z",
-          "latestBlockHeight": 1404970
+          "latestBlockTime": "2026-12-06T14:36:37.989319329Z",
+          "latestBlockHeight": 1422196
         },
         {
           "test": "REST CORS",
@@ -47374,7 +47695,7 @@
     },
     {
       "chain_name": "amitis",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47408,8 +47729,8 @@
               "url": "https://rpc.amitis.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.67594245Z",
-              "latestBlockHeight": 3257265
+              "latestBlockTime": "2026-12-06T14:36:38.723465099Z",
+              "latestBlockHeight": 3273003
             }
           ]
         },
@@ -47450,8 +47771,8 @@
           "url": "https://rpc.amitis.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.67594245Z",
-          "latestBlockHeight": 3257265
+          "latestBlockTime": "2026-12-06T14:36:38.723465099Z",
+          "latestBlockHeight": 3273003
         },
         {
           "test": "REST CORS",
@@ -47471,7 +47792,7 @@
     },
     {
       "chain_name": "wolochain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47506,8 +47827,8 @@
               "url": "https://aoe2war.com/rpc-mainnet/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:59.855855313Z",
-              "latestBlockHeight": 3341518
+              "latestBlockTime": "2026-12-06T14:36:39.320330735Z",
+              "latestBlockHeight": 3358727
             }
           ]
         },
@@ -47550,8 +47871,8 @@
           "url": "https://aoe2war.com/rpc-mainnet/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:59.855855313Z",
-          "latestBlockHeight": 3341518
+          "latestBlockTime": "2026-12-06T14:36:39.320330735Z",
+          "latestBlockHeight": 3358727
         },
         {
           "test": "REST CORS",
@@ -47572,7 +47893,7 @@
     },
     {
       "chain_name": "turkchain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47607,8 +47928,8 @@
               "url": "https://node.turkscan.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:02.085319423Z",
-              "latestBlockHeight": 3493171
+              "latestBlockTime": "2026-12-06T14:36:41.581102924Z",
+              "latestBlockHeight": 3509710
             }
           ]
         },
@@ -47651,8 +47972,8 @@
           "url": "https://node.turkscan.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:02.085319423Z",
-          "latestBlockHeight": 3493171
+          "latestBlockTime": "2026-12-06T14:36:41.581102924Z",
+          "latestBlockHeight": 3509710
         },
         {
           "test": "REST CORS",
@@ -47673,7 +47994,7 @@
     },
     {
       "chain_name": "safrochain",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47707,8 +48028,8 @@
               "url": "https://rpc1.safrochain.network/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:06.915232752Z",
-              "latestBlockHeight": 5072587
+              "latestBlockTime": "2026-12-06T14:36:44.091627341Z",
+              "latestBlockHeight": 5103231
             }
           ]
         },
@@ -47749,8 +48070,8 @@
           "url": "https://rpc1.safrochain.network/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:06.915232752Z",
-          "latestBlockHeight": 5072587
+          "latestBlockTime": "2026-12-06T14:36:44.091627341Z",
+          "latestBlockHeight": 5103231
         },
         {
           "test": "REST CORS",
@@ -47770,7 +48091,7 @@
     },
     {
       "chain_name": "gonka",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47835,8 +48156,8 @@
               "url": "https://node1.gonka.ai:8443/chain-rpc/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:05.235612819Z",
-              "latestBlockHeight": 7394864
+              "latestBlockTime": "2026-12-06T14:36:41.925559533Z",
+              "latestBlockHeight": 7410927
             }
           ]
         },
@@ -47901,8 +48222,8 @@
           "url": "https://node1.gonka.ai:8443/chain-rpc/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:05.235612819Z",
-          "latestBlockHeight": 7394864
+          "latestBlockTime": "2026-12-06T14:36:41.925559533Z",
+          "latestBlockHeight": 7410927
         },
         {
           "test": "REST CORS",
@@ -47922,7 +48243,7 @@
     },
     {
       "chain_name": "mucoin",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -47956,8 +48277,8 @@
               "url": "https://rpc.mucoin.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:36:51.33888556Z",
-              "latestBlockHeight": 1392396
+              "latestBlockTime": "2026-12-06T14:36:37.121305999Z",
+              "latestBlockHeight": 1401401
             }
           ]
         },
@@ -47998,8 +48319,8 @@
           "url": "https://rpc.mucoin.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:36:51.33888556Z",
-          "latestBlockHeight": 1392396
+          "latestBlockTime": "2026-12-06T14:36:37.121305999Z",
+          "latestBlockHeight": 1401401
         },
         {
           "test": "REST CORS",
@@ -48126,7 +48447,7 @@
     },
     {
       "chain_name": "sovr",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48160,8 +48481,8 @@
               "url": "https://rpc.sovrchain.net/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:00.990372302Z",
-              "latestBlockHeight": 3193947
+              "latestBlockTime": "2026-12-06T14:36:37.149540678Z",
+              "latestBlockHeight": 3208537
             }
           ]
         },
@@ -48202,8 +48523,8 @@
           "url": "https://rpc.sovrchain.net/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:00.990372302Z",
-          "latestBlockHeight": 3193947
+          "latestBlockTime": "2026-12-06T14:36:37.149540678Z",
+          "latestBlockHeight": 3208537
         },
         {
           "test": "REST CORS",
@@ -48223,7 +48544,7 @@
     },
     {
       "chain_name": "hyve",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48257,8 +48578,8 @@
               "url": "https://tendermint.hyvechain.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:05.121649525Z",
-              "latestBlockHeight": 6278902
+              "latestBlockTime": "2026-12-06T14:36:42.342116431Z",
+              "latestBlockHeight": 6302898
             }
           ]
         },
@@ -48299,8 +48620,8 @@
           "url": "https://tendermint.hyvechain.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:05.121649525Z",
-          "latestBlockHeight": 6278902
+          "latestBlockTime": "2026-12-06T14:36:42.342116431Z",
+          "latestBlockHeight": 6302898
         },
         {
           "test": "REST CORS",
@@ -48320,7 +48641,7 @@
     },
     {
       "chain_name": "blg24",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48354,8 +48675,8 @@
               "url": "https://node.gold24coin.com/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:04.843349256Z",
-              "latestBlockHeight": 3289443
+              "latestBlockTime": "2026-12-06T14:36:41.18531947Z",
+              "latestBlockHeight": 3306655
             }
           ]
         },
@@ -48396,8 +48717,8 @@
           "url": "https://node.gold24coin.com/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:04.843349256Z",
-          "latestBlockHeight": 3289443
+          "latestBlockTime": "2026-12-06T14:36:41.18531947Z",
+          "latestBlockHeight": 3306655
         },
         {
           "test": "REST CORS",
@@ -48417,7 +48738,7 @@
     },
     {
       "chain_name": "luxa",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48451,8 +48772,8 @@
               "url": "https://luxa-rpc.onenov.xyz/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:05.466908825Z",
-              "latestBlockHeight": 541149
+              "latestBlockTime": "2026-12-06T14:36:39.998952885Z",
+              "latestBlockHeight": 557526
             }
           ]
         },
@@ -48493,8 +48814,8 @@
           "url": "https://luxa-rpc.onenov.xyz/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:05.466908825Z",
-          "latestBlockHeight": 541149
+          "latestBlockTime": "2026-12-06T14:36:39.998952885Z",
+          "latestBlockHeight": 557526
         },
         {
           "test": "REST CORS",
@@ -48514,7 +48835,7 @@
     },
     {
       "chain_name": "blakiston",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48548,8 +48869,8 @@
               "url": "https://rpc.blakiston.org/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:09.212695103Z",
-              "latestBlockHeight": 18051386
+              "latestBlockTime": "2026-12-06T14:36:47.110865494Z",
+              "latestBlockHeight": 18137120
             }
           ]
         },
@@ -48590,8 +48911,8 @@
           "url": "https://rpc.blakiston.org/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:09.212695103Z",
-          "latestBlockHeight": 18051386
+          "latestBlockTime": "2026-12-06T14:36:47.110865494Z",
+          "latestBlockHeight": 18137120
         },
         {
           "test": "REST CORS",
@@ -48611,7 +48932,7 @@
     },
     {
       "chain_name": "xpex",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -48722,7 +49043,7 @@
     },
     {
       "chain_name": "kripton",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": true,
       "rpcStatus": {
         "connectivitySuccess": true,
@@ -48756,8 +49077,8 @@
               "url": "https://rpc.kripton.live/status",
               "success": true,
               "stale": false,
-              "latestBlockTime": "2026-12-05T14:37:06.076853934Z",
-              "latestBlockHeight": 408617
+              "latestBlockTime": "2026-12-06T14:36:41.859506444Z",
+              "latestBlockHeight": 425847
             }
           ]
         },
@@ -48798,8 +49119,8 @@
           "url": "https://rpc.kripton.live/status",
           "success": true,
           "stale": false,
-          "latestBlockTime": "2026-12-05T14:37:06.076853934Z",
-          "latestBlockHeight": 408617
+          "latestBlockTime": "2026-12-06T14:36:41.859506444Z",
+          "latestBlockHeight": 425847
         },
         {
           "test": "REST CORS",
@@ -48819,7 +49140,7 @@
     },
     {
       "chain_name": "tatcoin",
-      "validationDate": "2026-12-05T14:36:05.200Z",
+      "validationDate": "2026-12-06T14:35:41.325Z",
       "validationSuccess": false,
       "rpcStatus": {
         "connectivitySuccess": false,
@@ -48838,7 +49159,7 @@
     }
   ],
   "lastValidationRun": {
-    "timestamp": "2026-12-05T14:36:05.200Z",
+    "timestamp": "2026-12-06T14:35:41.325Z",
     "chainsValidated": [
       "osmosis",
       "cosmoshub",
@@ -48973,6 +49294,7 @@
   "manualHaltChains": [
     "carbon",
     "coreum",
+    "gnodi",
     "gravitybridge",
     "initia",
     "noble",

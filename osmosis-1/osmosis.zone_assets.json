@@ -386,16 +386,38 @@
     {
       "chain_name": "irisnet",
       "base_denom": "uiris",
+      "path": "transfer/channel-111109/uiris",
+      "osmosis_verified": false,
+      "_comment": "IRISnet $IRIS"
+    },
+    {
+      "chain_name": "irisnet",
+      "base_denom": "uiris",
       "path": "transfer/channel-6/uiris",
-      "osmosis_verified": true,
-      "_comment": "IRISnet $IRIS",
+      "osmosis_verified": false,
+      "override_properties": {
+        "symbol": "IRIS.old",
+        "ibc": {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "irisnet",
+            "base_denom": "uiris",
+            "channel_id": "channel-3"
+          },
+          "chain": {
+            "channel_id": "channel-6",
+            "path": "transfer/channel-6/uiris"
+          }
+        }
+      },
+      "_comment": "IRISnet (old, irishub-1) $IRIS.old",
       "osmosis_unstable": true,
       "osmosis_unstable_reason": "source_chain_killed",
       "osmosis_halt_deposits": true,
       "osmosis_deposit_halt_reason": "source_chain_killed",
       "osmosis_halt_withdrawals": true,
       "osmosis_withdrawal_halt_reason": "source_chain_killed",
-      "tooltip_message": "The IRISnet mainnet was proactively halted by validators due to an attack. The vulnerability has now been patched, and the validator community is currently working together to restart the mainnet. Following the restart, a new IBC connection will be established with Osmosis, rendering the current IBC tokens void. Osmosis users may contact the official IRISnet team at contact@irisnet.org to restore their tokens on the mainnet. Thank you for your patience and support."
+      "tooltip_message": "This IRIS was bridged from the old IRISnet mainnet (irishub-1), which was halted by validators after an attack. IRISnet has restarted as irishub-2 with a new IBC connection to Osmosis, and these old IBC tokens are void. The current IRIS on Osmosis is the one bridged over the new connection. Holders of this old IRIS may contact the official IRISnet team at contact@irisnet.org to restore their tokens on the mainnet."
     },
     {
       "chain_name": "starname",

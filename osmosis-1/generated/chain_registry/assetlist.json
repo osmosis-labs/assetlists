@@ -42717,6 +42717,40 @@
     {
       "denom_units": [
         {
+          "denom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+          "exponent": 0,
+          "aliases": [
+            "ukpt"
+          ]
+        },
+        {
+          "denom": "kpt",
+          "exponent": 8
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "name": "KRIPTON",
+      "display": "kpt",
+      "symbol": "KPT",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "kripton",
+            "base_denom": "ukpt",
+            "channel_id": "channel-0"
+          },
+          "chain": {
+            "channel_id": "channel-111106",
+            "path": "transfer/channel-111106/ukpt"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
           "denom": "ibc/76351FA8FA49F3C74694F70B77D8CFC3603088BA01351C7BB32CE8C104547474",
           "exponent": 0,
           "aliases": [
@@ -46951,40 +46985,6 @@
           "chain": {
             "channel_id": "channel-42",
             "path": "transfer/channel-42/factory/juno16uprl38e4ljj5ctuha9ehpvp2l93z3d5jmwj2cttt6jkhlrhscpqgglalk/wind.ash"
-          }
-        }
-      ]
-    },
-    {
-      "denom_units": [
-        {
-          "denom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
-          "exponent": 0,
-          "aliases": [
-            "ukpt"
-          ]
-        },
-        {
-          "denom": "kpt",
-          "exponent": 8
-        }
-      ],
-      "type_asset": "ics20",
-      "base": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
-      "name": "KRIPTON",
-      "display": "kpt",
-      "symbol": "KPT",
-      "traces": [
-        {
-          "type": "ibc",
-          "counterparty": {
-            "chain_name": "kripton",
-            "base_denom": "ukpt",
-            "channel_id": "channel-0"
-          },
-          "chain": {
-            "channel_id": "channel-111106",
-            "path": "transfer/channel-111106/ukpt"
           }
         }
       ]

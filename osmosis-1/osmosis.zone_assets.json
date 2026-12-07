@@ -410,7 +410,7 @@
           }
         }
       },
-      "_comment": "IRISnet (old, irishub-1) $IRIS.old",
+      "_comment": "IRISnet $IRIS",
       "osmosis_unstable": true,
       "osmosis_unstable_reason": "source_chain_killed",
       "osmosis_halt_deposits": true,
@@ -1882,9 +1882,7 @@
       "base_denom": "umedas",
       "path": "transfer/channel-87042/umedas",
       "osmosis_verified": true,
-      "_comment": "Medas Digital Network $MEDAS",
-      "osmosis_unstable": true,
-      "osmosis_unstable_reason": "ibc_client"
+      "_comment": "Medas Digital Network $MEDAS"
     },
     {
       "chain_name": "juno",
@@ -6098,7 +6096,13 @@
       "base_denom": "uneutaro",
       "path": "transfer/channel-79092/uneutaro",
       "osmosis_verified": true,
-      "_comment": "Neutaro $NTMPI"
+      "_comment": "Neutaro $NTMPI",
+      "osmosis_unstable": true,
+      "osmosis_unstable_reason": "ibc_client",
+      "osmosis_halt_deposits": true,
+      "osmosis_deposit_halt_reason": "bridge_down",
+      "osmosis_halt_withdrawals": true,
+      "osmosis_withdrawal_halt_reason": "bridge_down"
     },
     {
       "chain_name": "gateway",
@@ -13172,7 +13176,13 @@
       "base_denom": "ahyve",
       "path": "transfer/channel-110655/ahyve",
       "osmosis_verified": false,
-      "_comment": "HyveChain $HYVE"
+      "_comment": "HyveChain $HYVE",
+      "osmosis_unstable": true,
+      "osmosis_unstable_reason": "ibc_client",
+      "osmosis_halt_deposits": true,
+      "osmosis_deposit_halt_reason": "bridge_down",
+      "osmosis_halt_withdrawals": true,
+      "osmosis_withdrawal_halt_reason": "bridge_down"
     },
     {
       "chain_name": "carbon",
@@ -13752,7 +13762,13 @@
       "chain_name": "xpex",
       "base_denom": "uxpx",
       "path": "transfer/channel-111110/uxpx",
-      "_comment": "XPEX $XPX"
+      "_comment": "XPEX $XPX",
+      "osmosis_unstable": true,
+      "osmosis_unstable_reason": "ibc_client",
+      "osmosis_halt_deposits": true,
+      "osmosis_deposit_halt_reason": "bridge_down",
+      "osmosis_halt_withdrawals": true,
+      "osmosis_withdrawal_halt_reason": "bridge_down"
     },
     {
       "chain_name": "xpex",
@@ -13773,7 +13789,7 @@
           }
         }
       },
-      "_comment": "XPEX (old channel) $XPX.old",
+      "_comment": "XPEX $XPX",
       "osmosis_unstable": true,
       "osmosis_unstable_reason": "ibc_client",
       "osmosis_halt_deposits": true,
@@ -13793,6 +13809,18 @@
       "osmosis_halt_withdrawals": true,
       "osmosis_withdrawal_halt_reason": "manual",
       "tooltip_message": "This asset appeared on a source chain whose transfers are manually halted. Deposits and withdrawals are halted pending manual review."
+    },
+    {
+      "chain_name": "kripton",
+      "base_denom": "ukpt",
+      "path": "transfer/channel-111106/ukpt",
+      "_comment": "KRIPTON $KPT",
+      "osmosis_unstable": true,
+      "osmosis_unstable_reason": "ibc_client",
+      "osmosis_halt_deposits": true,
+      "osmosis_deposit_halt_reason": "bridge_down",
+      "osmosis_halt_withdrawals": true,
+      "osmosis_withdrawal_halt_reason": "bridge_down"
     }
   ]
 }

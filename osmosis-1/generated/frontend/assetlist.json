@@ -7590,13 +7590,10 @@
       "name": "Medas Digital Network",
       "isAlloyed": false,
       "verified": true,
-      "unstable": true,
-      "unstableReason": "ibc_client",
+      "unstable": false,
       "disabled": false,
       "preview": false,
-      "listingDate": "2025-10-29T11:39:21.204Z",
-      "lastDowntimeDate": "2026-05-22T09:57:52.115Z",
-      "lastRecoveryDate": "2026-10-03T16:25:52.459Z"
+      "listingDate": "2025-10-29T11:39:21.204Z"
     },
     {
       "chainName": "juno",
@@ -23677,10 +23674,16 @@
       "name": "Neutaro",
       "isAlloyed": false,
       "verified": true,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
       "disabled": false,
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
       "preview": false,
-      "listingDate": "2024-11-15T04:00:00.000Z"
+      "listingDate": "2024-11-15T04:00:00.000Z",
+      "lastDowntimeDate": "2026-12-07T14:37:13.779Z"
     },
     {
       "chainName": "gateway",
@@ -49827,9 +49830,15 @@
       "name": "HyveChain",
       "isAlloyed": false,
       "verified": false,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
       "disabled": false,
-      "preview": false
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
+      "preview": false,
+      "lastDowntimeDate": "2026-12-07T14:37:13.779Z"
     },
     {
       "chainName": "carbon",
@@ -52518,9 +52527,15 @@
       "name": "XPEX",
       "isAlloyed": false,
       "verified": false,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
       "disabled": false,
-      "preview": false
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
+      "preview": false,
+      "lastDowntimeDate": "2026-12-07T14:37:13.779Z"
     },
     {
       "chainName": "xpex",
@@ -52623,6 +52638,61 @@
         "sourceDenom": "ustrd"
       },
       "lastDowntimeDate": "2026-11-23T14:37:26.751Z"
+    },
+    {
+      "chainName": "kripton",
+      "sourceDenom": "ukpt",
+      "coinMinimalDenom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "symbol": "KPT",
+      "decimals": 8,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
+      },
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "kripton",
+            "chainId": "kripton-1",
+            "sourceDenom": "ukpt",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111106",
+            "path": "transfer/channel-111106/ukpt"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "kripton",
+          "sourceDenom": "ukpt",
+          "chainType": "cosmos",
+          "chainId": "kripton-1",
+          "symbol": "KPT",
+          "decimals": 8,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "name": "KRIPTON",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
+      "disabled": false,
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
+      "preview": false,
+      "lastDowntimeDate": "2026-12-07T14:37:13.779Z"
     },
     {
       "chainName": "akash",
@@ -58528,55 +58598,6 @@
       ],
       "variantGroupKey": "ibc/57BD7DB23E685F6B0BB9013E51CFB627FBFE9347360137159703E963B179E7C7",
       "name": "ashWIND",
-      "isAlloyed": false,
-      "verified": false,
-      "unstable": false,
-      "disabled": false,
-      "preview": false
-    },
-    {
-      "chainName": "kripton",
-      "sourceDenom": "ukpt",
-      "coinMinimalDenom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
-      "symbol": "KPT",
-      "decimals": 8,
-      "logoURIs": {
-        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
-      },
-      "categories": [],
-      "transferMethods": [
-        {
-          "name": "Osmosis IBC Transfer",
-          "type": "ibc",
-          "counterparty": {
-            "chainName": "kripton",
-            "chainId": "kripton-1",
-            "sourceDenom": "ukpt",
-            "port": "transfer",
-            "channelId": "channel-0"
-          },
-          "chain": {
-            "port": "transfer",
-            "channelId": "channel-111106",
-            "path": "transfer/channel-111106/ukpt"
-          }
-        }
-      ],
-      "counterparty": [
-        {
-          "chainName": "kripton",
-          "sourceDenom": "ukpt",
-          "chainType": "cosmos",
-          "chainId": "kripton-1",
-          "symbol": "KPT",
-          "decimals": 8,
-          "logoURIs": {
-            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
-          }
-        }
-      ],
-      "variantGroupKey": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
-      "name": "KRIPTON",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,

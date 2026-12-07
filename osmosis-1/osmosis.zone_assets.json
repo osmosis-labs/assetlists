@@ -13729,8 +13729,29 @@
     {
       "chain_name": "xpex",
       "base_denom": "uxpx",
+      "path": "transfer/channel-111110/uxpx",
+      "_comment": "XPEX $XPX"
+    },
+    {
+      "chain_name": "xpex",
+      "base_denom": "uxpx",
       "path": "transfer/channel-111103/uxpx",
-      "_comment": "XPEX $XPX",
+      "override_properties": {
+        "symbol": "XPX.old",
+        "ibc": {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "xpex",
+            "base_denom": "uxpx",
+            "channel_id": "channel-1"
+          },
+          "chain": {
+            "channel_id": "channel-111103",
+            "path": "transfer/channel-111103/uxpx"
+          }
+        }
+      },
+      "_comment": "XPEX (old channel) $XPX.old",
       "osmosis_unstable": true,
       "osmosis_unstable_reason": "ibc_client",
       "osmosis_halt_deposits": true,

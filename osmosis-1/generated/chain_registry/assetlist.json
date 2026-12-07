@@ -42579,6 +42579,40 @@
     {
       "denom_units": [
         {
+          "denom": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
+          "exponent": 0,
+          "aliases": [
+            "uxpx"
+          ]
+        },
+        {
+          "denom": "xpx",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
+      "name": "XPEX",
+      "display": "xpx",
+      "symbol": "XPX",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "xpex",
+            "base_denom": "uxpx",
+            "channel_id": "channel-2"
+          },
+          "chain": {
+            "channel_id": "channel-111110",
+            "path": "transfer/channel-111110/uxpx"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
           "denom": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
           "exponent": 0,
           "aliases": [
@@ -55787,40 +55821,6 @@
           "chain": {
             "channel_id": "channel-251",
             "path": "transfer/channel-251/factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp"
-          }
-        }
-      ]
-    },
-    {
-      "denom_units": [
-        {
-          "denom": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
-          "exponent": 0,
-          "aliases": [
-            "uxpx"
-          ]
-        },
-        {
-          "denom": "xpx",
-          "exponent": 6
-        }
-      ],
-      "type_asset": "ics20",
-      "base": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
-      "name": "XPEX",
-      "display": "xpx",
-      "symbol": "XPX",
-      "traces": [
-        {
-          "type": "ibc",
-          "counterparty": {
-            "chain_name": "xpex",
-            "base_denom": "uxpx",
-            "channel_id": "channel-2"
-          },
-          "chain": {
-            "channel_id": "channel-111110",
-            "path": "transfer/channel-111110/uxpx"
           }
         }
       ]

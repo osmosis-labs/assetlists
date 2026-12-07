@@ -1683,8 +1683,60 @@
     {
       "chainName": "irisnet",
       "sourceDenom": "uiris",
-      "coinMinimalDenom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+      "coinMinimalDenom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
       "symbol": "IRIS",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+      },
+      "coingeckoId": "iris-network",
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "irisnet",
+            "chainId": "irishub-2",
+            "sourceDenom": "uiris",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111109",
+            "path": "transfer/channel-111109/uiris"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "irisnet",
+          "sourceDenom": "uiris",
+          "chainType": "cosmos",
+          "chainId": "irishub-2",
+          "symbol": "IRIS",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+      "name": "IRISnet",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "irisnet",
+      "sourceDenom": "uiris",
+      "coinMinimalDenom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+      "symbol": "IRIS.old",
       "decimals": 6,
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
@@ -1736,10 +1788,10 @@
           }
         }
       ],
-      "variantGroupKey": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+      "variantGroupKey": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
       "name": "IRISnet",
       "isAlloyed": false,
-      "verified": true,
+      "verified": false,
       "unstable": true,
       "unstableReason": "source_chain_killed",
       "disabled": false,
@@ -1748,7 +1800,7 @@
       "haltWithdrawals": true,
       "withdrawalHaltReason": "source_chain_killed",
       "preview": false,
-      "tooltipMessage": "The IRISnet mainnet was proactively halted by validators due to an attack. The vulnerability has now been patched, and the validator community is currently working together to restart the mainnet. Following the restart, a new IBC connection will be established with Osmosis, rendering the current IBC tokens void. Osmosis users may contact the official IRISnet team at contact@irisnet.org to restore their tokens on the mainnet. Thank you for your patience and support.",
+      "tooltipMessage": "This IRIS was bridged from the old IRISnet mainnet (irishub-1), which was halted by validators after an attack. IRISnet has restarted as irishub-2 with a new IBC connection to Osmosis, and these old IBC tokens are void. The current IRIS on Osmosis is the one bridged over the new connection. Holders of this old IRIS may contact the official IRISnet team at contact@irisnet.org to restore their tokens on the mainnet.",
       "lastDowntimeDate": "2026-09-29T15:16:56.685Z"
     },
     {
@@ -57054,58 +57106,6 @@
       ],
       "variantGroupKey": "ibc/863B6B2B3A314BF44CF11F1C79B7EE3BBC7B79480AABF20C0C8083DDFDD7D479",
       "name": "TeaForTwo",
-      "isAlloyed": false,
-      "verified": false,
-      "unstable": false,
-      "disabled": false,
-      "preview": false
-    },
-    {
-      "chainName": "irisnet",
-      "sourceDenom": "uiris",
-      "coinMinimalDenom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
-      "symbol": "IRIS.irisnet",
-      "decimals": 6,
-      "logoURIs": {
-        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
-        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
-      },
-      "coingeckoId": "iris-network",
-      "categories": [],
-      "transferMethods": [
-        {
-          "name": "Osmosis IBC Transfer",
-          "type": "ibc",
-          "counterparty": {
-            "chainName": "irisnet",
-            "chainId": "irishub-2",
-            "sourceDenom": "uiris",
-            "port": "transfer",
-            "channelId": "channel-0"
-          },
-          "chain": {
-            "port": "transfer",
-            "channelId": "channel-111109",
-            "path": "transfer/channel-111109/uiris"
-          }
-        }
-      ],
-      "counterparty": [
-        {
-          "chainName": "irisnet",
-          "sourceDenom": "uiris",
-          "chainType": "cosmos",
-          "chainId": "irishub-2",
-          "symbol": "IRIS",
-          "decimals": 6,
-          "logoURIs": {
-            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
-            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
-          }
-        }
-      ],
-      "variantGroupKey": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
-      "name": "IRISnet",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,

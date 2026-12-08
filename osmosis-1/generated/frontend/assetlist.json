@@ -19556,10 +19556,12 @@
       "name": "Cosmos Airdrop Chat",
       "isAlloyed": false,
       "verified": true,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "market",
       "disabled": false,
       "preview": false,
-      "listingDate": "2024-05-06T12:00:00.000Z"
+      "listingDate": "2024-05-06T12:00:00.000Z",
+      "lastDowntimeDate": "2026-12-08T14:37:23.030Z"
     },
     {
       "chainName": "neutron",
@@ -52695,6 +52697,60 @@
       "lastDowntimeDate": "2026-12-07T14:37:13.779Z"
     },
     {
+      "chainName": "cosmoshub",
+      "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+      "coinMinimalDenom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "symbol": "hATOM",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
+      },
+      "categories": [
+        "liquid_staking"
+      ],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "cosmoshub",
+            "chainId": "cosmoshub-4",
+            "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+            "port": "transfer",
+            "channelId": "channel-141"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "cosmoshub",
+          "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+          "chainType": "cosmos",
+          "chainId": "cosmoshub-4",
+          "symbol": "hATOM",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "name": "Hydro Staked ATOM",
+      "isAlloyed": false,
+      "verified": true,
+      "unstable": false,
+      "disabled": false,
+      "preview": false,
+      "listingDate": "2026-12-08T14:37:52.656Z"
+    },
+    {
       "chainName": "akash",
       "sourceDenom": "uact",
       "coinMinimalDenom": "ibc/76351FA8FA49F3C74694F70B77D8CFC3603088BA01351C7BB32CE8C104547474",
@@ -55349,59 +55405,6 @@
       ],
       "variantGroupKey": "ibc/C4ADBE450CB4BEA472996ACAD5F5D40A8F30988C12076C119ED36E09B67EA43A",
       "name": "Mr. Cinnamon",
-      "isAlloyed": false,
-      "verified": false,
-      "unstable": false,
-      "disabled": false,
-      "preview": false
-    },
-    {
-      "chainName": "cosmoshub",
-      "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
-      "coinMinimalDenom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
-      "symbol": "hATOM",
-      "decimals": 6,
-      "logoURIs": {
-        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
-        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
-      },
-      "categories": [
-        "liquid_staking"
-      ],
-      "transferMethods": [
-        {
-          "name": "Osmosis IBC Transfer",
-          "type": "ibc",
-          "counterparty": {
-            "chainName": "cosmoshub",
-            "chainId": "cosmoshub-4",
-            "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
-            "port": "transfer",
-            "channelId": "channel-141"
-          },
-          "chain": {
-            "port": "transfer",
-            "channelId": "channel-0",
-            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
-          }
-        }
-      ],
-      "counterparty": [
-        {
-          "chainName": "cosmoshub",
-          "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
-          "chainType": "cosmos",
-          "chainId": "cosmoshub-4",
-          "symbol": "hATOM",
-          "decimals": 6,
-          "logoURIs": {
-            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
-            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
-          }
-        }
-      ],
-      "variantGroupKey": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
-      "name": "Hydro Staked ATOM",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,

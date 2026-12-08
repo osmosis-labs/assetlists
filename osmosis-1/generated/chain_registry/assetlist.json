@@ -42751,6 +42751,40 @@
     {
       "denom_units": [
         {
+          "denom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+          "exponent": 0,
+          "aliases": [
+            "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          ]
+        },
+        {
+          "denom": "hatom",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "name": "Hydro Staked ATOM",
+      "display": "hatom",
+      "symbol": "hATOM",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "cosmoshub",
+            "base_denom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+            "channel_id": "channel-141"
+          },
+          "chain": {
+            "channel_id": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
           "denom": "ibc/76351FA8FA49F3C74694F70B77D8CFC3603088BA01351C7BB32CE8C104547474",
           "exponent": 0,
           "aliases": [
@@ -44587,40 +44621,6 @@
           "chain": {
             "channel_id": "channel-0",
             "path": "transfer/channel-0/factory/cosmos1czdq25vuxw64gcj3lwvl3z93l76d92y7nys9u2/cinn"
-          }
-        }
-      ]
-    },
-    {
-      "denom_units": [
-        {
-          "denom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
-          "exponent": 0,
-          "aliases": [
-            "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
-          ]
-        },
-        {
-          "denom": "hatom",
-          "exponent": 6
-        }
-      ],
-      "type_asset": "ics20",
-      "base": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
-      "name": "Hydro Staked ATOM",
-      "display": "hatom",
-      "symbol": "hATOM",
-      "traces": [
-        {
-          "type": "ibc",
-          "counterparty": {
-            "chain_name": "cosmoshub",
-            "base_denom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
-            "channel_id": "channel-141"
-          },
-          "chain": {
-            "channel_id": "channel-0",
-            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
           }
         }
       ]

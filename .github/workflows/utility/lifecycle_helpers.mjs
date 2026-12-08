@@ -10,6 +10,9 @@
 
 import * as fs from 'fs';
 
+export const LOW_LIQUIDITY_USD = 5000;
+export const LOW_VOLUME_24H_USD = 250;
+
 // ── Numia ────────────────────────────────────────────────────────────────────
 
 export const NUMIA_TOKENS_URL = 'https://public-osmosis-api.numia.xyz/tokens/v2/all';

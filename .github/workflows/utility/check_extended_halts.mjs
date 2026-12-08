@@ -47,14 +47,14 @@ import {
   fetchSqsLiquidityMap,
   isMarketGenuinelyFailing,
   loadJSON,
+  LOW_LIQUIDITY_USD,
+  LOW_VOLUME_24H_USD,
   resolveMarket,
   writeFileAtomic,
 } from './lifecycle_helpers.mjs';
 
 const SIXTY_DAYS_MS = 60 * 24 * 60 * 60 * 1000;
 const SHUTDOWN_WINDOW_MS = 14 * 24 * 60 * 60 * 1000;
-const LOW_LIQUIDITY_USD = 1000;
-const LOW_VOLUME_24H_USD = 100;
 const MAX_CHAINS_PER_RUN = 10;
 
 const args = process.argv.slice(2);

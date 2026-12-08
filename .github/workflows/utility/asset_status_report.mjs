@@ -3,7 +3,7 @@
 //     1. Unstable assets (with reason, dates, halt status, days until the 60d milestone)
 //     2. Halt status (every asset with halt_deposits or halt_withdrawals)
 //     3. Disabled assets (osmosis_disabled === true)
-//     4. Verification-borderline assets (verified but failing market thresholds)
+//     4. Verified assets below market thresholds
 //     5. Inconsistencies (invariants violated; e.g. osmosis_unstable=true with no state.lastDowntimeDate)
 //
 //   Read-only. No mutations.
@@ -19,11 +19,11 @@ import {
   fetchAlloyConstituentMap,
   fetchNumia,
   loadJSON,
+  LOW_LIQUIDITY_USD,
+  LOW_VOLUME_24H_USD,
   resolveMarket,
 } from './lifecycle_helpers.mjs';
 
-const LOW_LIQUIDITY_USD = 1000;
-const LOW_VOLUME_24H_USD = 100;
 const SIXTY_DAYS_MS = 60 * 24 * 60 * 60 * 1000;
 
 const args = process.argv.slice(2);
@@ -209,7 +209,7 @@ async function main() {
   }
   lines.push('');
 
-  lines.push(`## 4. Verification-borderline assets (${borderline.length})`);
+  lines.push(`## 4. Verified assets below market thresholds (${borderline.length})`);
   lines.push('');
   lines.push('Verified, not currently unstable, but market check is failing today. ' +
     'Watch list for assets that may enter the unstable lifecycle soon.');

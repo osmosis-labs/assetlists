@@ -42,14 +42,14 @@ import {
   findStateAsset,
   isMarketGenuinelyFailing,
   loadJSON,
+  LOW_LIQUIDITY_USD,
+  LOW_VOLUME_24H_USD,
   materialiseStateAsset,
   resolveMarket,
   writeFileAtomic,
   writeLifecycleState,
 } from './lifecycle_helpers.mjs';
 
-const LOW_LIQUIDITY_USD = 1000;        // matches MIN_LIQUIDITY_USD elsewhere
-const LOW_VOLUME_24H_USD = 100;
 const REQUIRED_CONSECUTIVE_RUNS = 7;
 const RECOVERY_RUNS_TO_CLEAR_UNSTABLE = 7;
 // Post-listing grace period: assets within this window from their listing

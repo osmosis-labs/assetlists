@@ -585,7 +585,7 @@ Each flag has a paired `*_reason` enum field. The frontend uses the reason to pi
    (osmosis_verified is never changed by the lifecycle scripts)
 ```
 
-A second, independent track exists for market-driven unstable. When a verified, non-disabled asset is post-grace (23+ days past listing) and fails the market check (`liquidity < $1k && volume_24h < $100`) for 7 consecutive daily runs, it is flagged with reason `market`. The same 60-day timeline applies. Recovery is single-day for the halt and 7-day for the full unstable clear; on full recovery, state history is wiped.
+The market check flags an eligible asset with reason `market` after 7 consecutive daily failures following its 23-day listing grace period. A failure requires Numia liquidity under $5,000 and 24-hour volume under $250, with SQS also showing under $5,000 in pool liquidity. The same thresholds apply to the 60-day deposit halt check and to recovery. The warning clears after 7 confirmed recovery runs.
 
 #### Scripts in the daily cron (in order)
 
@@ -601,7 +601,7 @@ A second, independent track exists for market-driven unstable. When a verified, 
 
 #### On-demand utility
 
-**`asset_status_report.mjs`** (read-only; run by hand with `node asset_status_report.mjs [<zone_name>]` from `.github/workflows/utility`, no workflow invokes it). Produces a five-section markdown report covering unstable assets, halt status, disabled assets, verification-borderline assets, and detected invariant violations.
+**`asset_status_report.mjs`** is read-only. Run `node asset_status_report.mjs [<zone_name>]` from `.github/workflows/utility` to report unstable assets, halt status, disabled assets, verified assets below market thresholds, and detected invariant violations.
 
 #### Safety mechanisms
 

@@ -8088,6 +8088,7 @@
       "haltDeposits": true,
       "depositHaltReason": "extended_unstable_market",
       "preview": false,
+      "tooltipMessage": "Axelar governance has approved discontinuing Axelar's Fantom integration. Bridge WFTM.axl back to Fantom through app.axelar.network before 14 January 2027; after that date Axelar will formally discontinue the integration through follow-up governance proposals. Source: https://www.mintscan.io/axelar/proposals/514",
       "lastDowntimeDate": "2026-05-28T09:17:16.684Z"
     },
     {
@@ -52706,6 +52707,7 @@
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
         "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
       },
+      "coingeckoId": "hydro-staked-atom",
       "categories": [
         "liquid_staking"
       ],
@@ -55455,6 +55457,59 @@
         }
       ],
       "variantGroupKey": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+      "name": "Liquid Staked ATOM",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "cosmoshub",
+      "sourceDenom": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+      "coinMinimalDenom": "ibc/F71DA4D3E4CC0DD889155071E19ABE1036FB5E300C8E9CEF42C06BA70C72964B",
+      "symbol": "vATOM",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.svg"
+      },
+      "categories": [
+        "liquid_staking"
+      ],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "cosmoshub",
+            "chainId": "cosmoshub-4",
+            "sourceDenom": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+            "port": "transfer",
+            "channelId": "channel-141"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "cosmoshub",
+          "sourceDenom": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+          "chainType": "cosmos",
+          "chainId": "cosmoshub-4",
+          "symbol": "vATOM",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/F71DA4D3E4CC0DD889155071E19ABE1036FB5E300C8E9CEF42C06BA70C72964B",
       "name": "Liquid Staked ATOM",
       "isAlloyed": false,
       "verified": false,

@@ -2588,9 +2588,7 @@
         "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/sommelier/images/somm.svg"
       },
       "coingeckoId": "sommelier",
-      "categories": [
-        "defi"
-      ],
+      "categories": [],
       "transferMethods": [
         {
           "name": "Osmosis IBC Transfer",
@@ -2627,9 +2625,15 @@
       "name": "Sommelier",
       "isAlloyed": false,
       "verified": true,
-      "unstable": false,
+      "unstable": true,
+      "unstableReason": "ibc_client",
       "disabled": false,
-      "preview": false
+      "haltDeposits": true,
+      "depositHaltReason": "bridge_down",
+      "haltWithdrawals": true,
+      "withdrawalHaltReason": "bridge_down",
+      "preview": false,
+      "lastDowntimeDate": "2026-12-10T14:40:24.491Z"
     },
     {
       "chainName": "bandchain",

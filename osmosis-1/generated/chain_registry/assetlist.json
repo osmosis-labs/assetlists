@@ -42786,6 +42786,40 @@
     {
       "denom_units": [
         {
+          "denom": "ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87",
+          "exponent": 0,
+          "aliases": [
+            "uaeth"
+          ]
+        },
+        {
+          "denom": "aeth",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87",
+      "name": "Aether",
+      "display": "aeth",
+      "symbol": "AETH",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "aether",
+            "base_denom": "uaeth",
+            "channel_id": "channel-0"
+          },
+          "chain": {
+            "channel_id": "channel-111112",
+            "path": "transfer/channel-111112/uaeth"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
           "denom": "ibc/76351FA8FA49F3C74694F70B77D8CFC3603088BA01351C7BB32CE8C104547474",
           "exponent": 0,
           "aliases": [
@@ -55822,6 +55856,40 @@
           "chain": {
             "channel_id": "channel-251",
             "path": "transfer/channel-251/factory/terra186rpfczl7l2kugdsqqedegl4es4hp624phfc7ddy8my02a4e8lgq5rlx7y/ampCAPA"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/59EE55111B57001DE02D332F429C392222F8578F6A6D5E985092731D432E4E72",
+          "exponent": 0,
+          "aliases": [
+            "factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA"
+          ]
+        },
+        {
+          "denom": "xCAPA",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/59EE55111B57001DE02D332F429C392222F8578F6A6D5E985092731D432E4E72",
+      "name": "Solid Liquid Staked CAPA",
+      "display": "xCAPA",
+      "symbol": "xCAPA",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "terra2",
+            "base_denom": "factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA",
+            "channel_id": "channel-1"
+          },
+          "chain": {
+            "channel_id": "channel-251",
+            "path": "transfer/channel-251/factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA"
           }
         }
       ]

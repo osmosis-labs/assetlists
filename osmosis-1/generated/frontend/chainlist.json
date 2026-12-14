@@ -7924,13 +7924,13 @@
         ],
         "rest": [
           {
-            "address": "https://sommelier-api.polkachu.com"
-          },
-          {
             "address": "https://lcd-sommelier.keplr.app"
           },
           {
             "address": "https://api-sommelier.pupmos.network"
+          },
+          {
+            "address": "https://sommelier-api.polkachu.com"
           },
           {
             "address": "https://som.api.m.stavr.tech"
@@ -8704,13 +8704,13 @@
             "address": "https://api.decentr.chaintools.tech/"
           },
           {
+            "address": "https://decentr.api.m.stavr.tech"
+          },
+          {
             "address": "https://decentr-api.polkachu.com"
           },
           {
             "address": "https://rest.mainnet.decentr.xyz"
-          },
-          {
-            "address": "https://decentr.api.m.stavr.tech"
           }
         ]
       },
@@ -10979,6 +10979,12 @@
           "coinMinimalDenom": "factory/terra186rpfczl7l2kugdsqqedegl4es4hp624phfc7ddy8my02a4e8lgq5rlx7y/ampCAPA",
           "coinDecimals": 6,
           "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/ampCapa.png"
+        },
+        {
+          "coinDenom": "xCAPA",
+          "coinMinimalDenom": "factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA",
+          "coinDecimals": 6,
+          "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.png"
         },
         {
           "coinDenom": "LUNA-ampLUNA-ampLP",
@@ -15251,6 +15257,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://rpc-quicksilver.architectnodes.com"
+          },
+          {
             "address": "https://rpc-quicksilver.keplr.app"
           },
           {
@@ -15267,9 +15276,6 @@
           },
           {
             "address": "https://quicksilver.rpc.kjnodes.com"
-          },
-          {
-            "address": "https://rpc-quicksilver.architectnodes.com"
           },
           {
             "address": "https://quicksilver-rpc.staketab.org:443"
@@ -15301,6 +15307,9 @@
         ],
         "rest": [
           {
+            "address": "https://rest-quicksilver.architectnodes.com"
+          },
+          {
             "address": "https://lcd-quicksilver.keplr.app"
           },
           {
@@ -15314,9 +15323,6 @@
           },
           {
             "address": "https://quick.api.m.stavr.tech"
-          },
-          {
-            "address": "https://rest-quicksilver.architectnodes.com"
           },
           {
             "address": "https://quicksilver-rest.staketab.org"
@@ -22423,6 +22429,12 @@
         ],
         "rest": [
           {
+            "address": "https://lcd-saga.keplr.app"
+          },
+          {
+            "address": "https://saga-mainnet-lcd.autostake.com:443"
+          },
+          {
             "address": "https://saga-rest.publicnode.com"
           },
           {
@@ -22448,12 +22460,6 @@
           },
           {
             "address": "https://saga-api.polkachu.com"
-          },
-          {
-            "address": "https://lcd-saga.keplr.app"
-          },
-          {
-            "address": "https://saga-mainnet-lcd.autostake.com:443"
           }
         ]
       },
@@ -22655,18 +22661,18 @@
             "address": "https://rpc.cifer.ai"
           },
           {
-            "address": "http://119.59.126.109:26657"
+            "address": "https://cif_node.cifer.ai"
           },
           {
-            "address": "https://cif_node.cifer.ai"
+            "address": "http://119.59.126.109:26657"
           }
         ],
         "rest": [
           {
-            "address": "https://lcd.cifer.ai"
+            "address": "https://api.cifer.ai"
           },
           {
-            "address": "https://api.cifer.ai"
+            "address": "https://lcd.cifer.ai"
           }
         ]
       },
@@ -28904,16 +28910,16 @@
         ],
         "rest": [
           {
-            "address": "https://rest-mainnet-node2.divineray.ca:443"
-          },
-          {
-            "address": "https://rest-mainnet-node3.divineray.ca:443"
-          },
-          {
             "address": "https://rest-mainnet.divineray.ca"
           },
           {
             "address": "https://rest-mainnet.divineray.ca:443"
+          },
+          {
+            "address": "https://rest-mainnet-node2.divineray.ca:443"
+          },
+          {
+            "address": "https://rest-mainnet-node3.divineray.ca:443"
           }
         ]
       },
@@ -30889,6 +30895,14 @@
       ]
     },
     {
+      "chain_name": "aether",
+      "prettyName": "Aether",
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg"
+      }
+    },
+    {
       "chain_name": "blakiston",
       "status": "live",
       "networkType": "mainnet",
@@ -31138,10 +31152,67 @@
     },
     {
       "chain_name": "tatcoin",
+      "status": "live",
+      "networkType": "mainnet",
       "prettyName": "TatCoin",
+      "chain_id": "tat-1",
+      "bech32Prefix": "tat",
+      "bech32Config": {
+        "bech32PrefixAccAddr": "tat",
+        "bech32PrefixAccPub": "tatpub",
+        "bech32PrefixValAddr": "tatvaloper",
+        "bech32PrefixValPub": "tatvaloperpub",
+        "bech32PrefixConsAddr": "tatvalcons",
+        "bech32PrefixConsPub": "tatvalconspub"
+      },
+      "slip44": 118,
       "logo_URIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png"
-      }
+      },
+      "stakeCurrency": {
+        "coinDenom": "TAT",
+        "coinMinimalDenom": "utat",
+        "coinDecimals": 6,
+        "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png"
+      },
+      "feeCurrencies": [
+        {
+          "coinDenom": "TAT",
+          "coinMinimalDenom": "utat",
+          "coinDecimals": 6,
+          "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png",
+          "gasPriceStep": {
+            "low": 0.025,
+            "average": 0.03,
+            "high": 0.04
+          }
+        }
+      ],
+      "currencies": [
+        {
+          "coinDenom": "TAT",
+          "coinMinimalDenom": "utat",
+          "coinDecimals": 6,
+          "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png"
+        }
+      ],
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://tat-coin.duckdns.org/rpc/"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://tat-coin.duckdns.org"
+          }
+        ]
+      },
+      "explorers": [
+        {
+          "txPage": "https://tat-coin.duckdns.org/explorer?tx={txHash}"
+        }
+      ]
     }
   ]
 }

@@ -130,6 +130,10 @@ Four orthogonal states describe an asset's transfer health. Each has a distinct 
   - **Frontend output**: `disabled: true`
   - **Common reasons**: an asset that is only safely transferable through a partner UI (Composable PICA, Wormhole BTC, alloyed asset originators).
 
+- **`external_transfers_only`** (boolean, default: `false`). The generator leaves out the "Osmosis IBC Transfer" method, so the asset's `external_interface` `transfer_methods` are its only transfer path. The frontend lists them inline, with no IBC-down warning (which `osmosis_disabled` shows).
+  - **Frontend output**: no `type: "ibc"` entry in `transferMethods`
+  - **Common reasons**: the source chain's accounts use a key type the app's wallets can't sign for, so an in-app deposit can't be signed and a withdrawal to the wallet's address is refused.
+
 - **`osmosis_halt_deposits`** (boolean, default: `false`). Kill switch for the **deposit** direction. The asset-page Deposit button is greyed; the bridge flow renders a "deposits halted" screen with no external-provider fallback. Withdrawals remain available unless `osmosis_halt_withdrawals` is also set.
   - **Frontend output**: `haltDeposits: true`
   - **Companion field**: `osmosis_deposit_halt_reason` drives the localised banner.

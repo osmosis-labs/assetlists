@@ -61,6 +61,10 @@
           "type": "boolean",
           "description": "Whether the native Deposit/Withdraw flow should be skipped, routing the user to an external provider instead. UX router, not a kill switch."
         },
+        "external_transfers_only": {
+          "type": "boolean",
+          "description": "Omit the generated 'Osmosis IBC Transfer' method, so the asset's external_interface transfer_methods are the only transfer path. For assets whose source-chain accounts the app's wallets can't sign for. Unlike osmosis_disabled, the app shows no IBC-down warning."
+        },
         "osmosis_halt_deposits": {
           "type": "boolean",
           "description": "Kill switch: deposits are halted. Asset-page Deposit button is greyed and the bridge flow blocks the deposit direction."

@@ -1569,7 +1569,13 @@ export function setTransferMethods(asset_data) {
 
   });
 
-  if (asset_data.source_asset.chain_name !== asset_data.chainName) {
+  // Assets whose source-chain accounts the app's wallets can't sign for (e.g.
+  // post-quantum key types) opt out, leaving their external_interface methods
+  // as the only transfer path.
+  if (
+    asset_data.source_asset.chain_name !== asset_data.chainName &&
+    !asset_data.zone_asset?.external_transfers_only
+  ) {
     const live = chain_reg_cache.getFileProperty(asset_data.source_asset.chain_name, "chain", "status");
     if (live === "live") {
       const traces = getAssetProperty(asset_data.local_asset, "traces");

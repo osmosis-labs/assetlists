@@ -17362,7 +17362,7 @@
       "haltDeposits": true,
       "depositHaltReason": "manual",
       "preview": false,
-      "tooltipMessage": "The XRPL bridge has reopened following the exploit on 9 August 2026, but XRP.coreum is not fully backed. Withdrawals to XRPL are paid in order as the bridge's reserve allows, and may wait until it is topped up. XRP.coreum is being removed from the XRP alloy. Deposits to Osmosis remain disabled.",
+      "tooltipMessage": "The XRPL bridge has reopened following the exploit on 9 August 2026, but XRP.coreum is not fully backed. Withdrawals to XRPL are paid in order as the bridge's reserve allows, and may wait until it is topped up. XRP.coreum can no longer be added to the XRP alloy. Deposits to Osmosis remain disabled.",
       "listingDate": "2024-03-21T20:09:00.000Z"
     },
     {
@@ -27776,7 +27776,7 @@
       "haltWithdrawals": true,
       "withdrawalHaltReason": "manual",
       "preview": false,
-      "tooltipMessage": "XRP on Osmosis is still backed mostly by XRP.coreum, which has not been fully backed since the XRPL bridge exploit on 9 August 2026. XRP.coreum is being removed from XRP and can no longer be added to it. Until this is complete, XRP may not be fully backed. Deposits and withdrawals of XRP remain disabled. Take care when trading.",
+      "tooltipMessage": "XRP on Osmosis is still backed mostly by XRP.coreum, which has not been fully backed since the XRPL bridge exploit on 9 August 2026. XRP.coreum can no longer be added to XRP. While XRP.coreum remains in it, XRP may not be fully backed. Deposits and withdrawals of XRP remain disabled. Take care when trading.",
       "listingDate": "2024-12-05T17:03:58.027Z"
     },
     {
@@ -33811,8 +33811,6 @@
       "unstable": true,
       "unstableReason": "manual",
       "disabled": false,
-      "haltDeposits": true,
-      "depositHaltReason": "extended_unstable_market",
       "preview": false,
       "lastDowntimeDate": "2026-09-29T15:16:50.617Z"
     },
@@ -52822,20 +52820,10 @@
       "categories": [],
       "transferMethods": [
         {
-          "name": "Osmosis IBC Transfer",
-          "type": "ibc",
-          "counterparty": {
-            "chainName": "aether",
-            "chainId": "aether-1",
-            "sourceDenom": "uaeth",
-            "port": "transfer",
-            "channelId": "channel-0"
-          },
-          "chain": {
-            "port": "transfer",
-            "channelId": "channel-111112",
-            "path": "transfer/channel-111112/uaeth"
-          }
+          "name": "Aether Pay",
+          "type": "external_interface",
+          "depositUrl": "https://github.com/whoyoujoshin/aether/blob/main/docs/BRING-AETH-HOME.md#aether--osmosis",
+          "withdrawUrl": "https://github.com/whoyoujoshin/aether/blob/main/docs/BRING-AETH-HOME.md#osmosis--aether"
         }
       ],
       "counterparty": [

@@ -13152,15 +13152,6 @@
             "address": "https://main.rpc.agoric.net:443"
           },
           {
-            "address": "https://agoric-rpc.stakeangle.com"
-          },
-          {
-            "address": "https://agoric-rpc.polkachu.com:443"
-          },
-          {
-            "address": "https://agoric.rpc.kjnodes.com"
-          },
-          {
             "address": "https://agoric-mainnet-rpc.autostake.com:443"
           },
           {
@@ -13168,6 +13159,9 @@
           },
           {
             "address": "https://agoric-rpc.0base.dev"
+          },
+          {
+            "address": "https://agoric-rpc.stakeangle.com"
           },
           {
             "address": "https://agoric-rpc.w3coins.io"
@@ -13180,6 +13174,12 @@
           },
           {
             "address": "https://rpc.agoric.bronbro.io:443"
+          },
+          {
+            "address": "https://agoric-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://agoric.rpc.kjnodes.com"
           }
         ],
         "rest": [
@@ -27097,13 +27097,13 @@
         ],
         "rest": [
           {
+            "address": "https://initia-api.polkachu.com"
+          },
+          {
             "address": "https://rest.initia.xyz"
           },
           {
             "address": "https://initia-mainnet-lcd.autostake.com:443"
-          },
-          {
-            "address": "https://initia-api.polkachu.com"
           }
         ]
       },
@@ -30554,6 +30554,69 @@
       ]
     },
     {
+      "chain_name": "aether",
+      "status": "live",
+      "networkType": "mainnet",
+      "prettyName": "Aether",
+      "chain_id": "aether-1",
+      "bech32Prefix": "aether",
+      "bech32Config": {
+        "bech32PrefixAccAddr": "aether",
+        "bech32PrefixAccPub": "aetherpub",
+        "bech32PrefixValAddr": "aethervaloper",
+        "bech32PrefixValPub": "aethervaloperpub",
+        "bech32PrefixConsAddr": "aethervalcons",
+        "bech32PrefixConsPub": "aethervalconspub"
+      },
+      "slip44": 118,
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg"
+      },
+      "feeCurrencies": [
+        {
+          "coinDenom": "AETH",
+          "coinMinimalDenom": "uaeth",
+          "coinDecimals": 6,
+          "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
+          "gasPriceStep": {
+            "low": 0.0001,
+            "average": 0.0002,
+            "high": 0.0005
+          }
+        }
+      ],
+      "currencies": [
+        {
+          "coinDenom": "AETH",
+          "coinMinimalDenom": "uaeth",
+          "coinDecimals": 6,
+          "coinImageUrl": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png"
+        }
+      ],
+      "description": "Aether is a proof-of-work Cosmos SDK chain: validator seats are earned by native scrypt mining, not stake, and every account signs with ML-DSA-44 (NIST FIPS 204), a post-quantum signature scheme. Wallets that sign only secp256k1 (or ethsecp256k1) cannot sign for Aether accounts; they can still send to aether1 addresses over IBC.",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.aethchain.org"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://rest.aethchain.org"
+          }
+        ]
+      },
+      "explorers": [
+        {
+          "txPage": "https://explorer.aethchain.org/tx/${txHash}"
+        }
+      ],
+      "features": [
+        "ibc-go"
+      ]
+    },
+    {
       "chain_name": "ethereum",
       "prettyName": "Ethereum Mainnet",
       "logo_URIs": {
@@ -30893,14 +30956,6 @@
           "txPage": "https://scan.initia.xyz/moo-1/txs/${txHash}"
         }
       ]
-    },
-    {
-      "chain_name": "aether",
-      "prettyName": "Aether",
-      "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
-        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg"
-      }
     },
     {
       "chain_name": "blakiston",

@@ -70726,6 +70726,57 @@
       "preview": false
     },
     {
+      "chainName": "xion",
+      "sourceDenom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+      "coinMinimalDenom": "ibc/46DD6E8B903F2D65FDD63704739E82C691D88C70EC6F1695310AC09E84E23A30",
+      "symbol": "verUSD",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg"
+      },
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "xion",
+            "chainId": "xion-mainnet-1",
+            "sourceDenom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+            "port": "transfer",
+            "channelId": "channel-1"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-89321",
+            "path": "transfer/channel-89321/factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "xion",
+          "sourceDenom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+          "chainType": "cosmos",
+          "chainId": "xion-mainnet-1",
+          "symbol": "verUSD",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/46DD6E8B903F2D65FDD63704739E82C691D88C70EC6F1695310AC09E84E23A30",
+      "name": "Verona USD",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
       "chainName": "osmosis",
       "sourceDenom": "factory/osmo1vdvnznwg597qngrq9mnfcfk0am9jdc9y446jewhcqdreqz4r75xq5j5zvy/ymos",
       "coinMinimalDenom": "factory/osmo1vdvnznwg597qngrq9mnfcfk0am9jdc9y446jewhcqdreqz4r75xq5j5zvy/ymos",

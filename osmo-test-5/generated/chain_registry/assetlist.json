@@ -5982,15 +5982,16 @@
           "denom": "XION",
           "exponent": 6,
           "aliases": [
-            "xion"
+            "xion",
+            "VERONA"
           ]
         }
       ],
       "type_asset": "ics20",
       "base": "ibc/C34D578ABDA051E1CB3AC2C24834E7E43E0F7FA37DB8EE114FB5F263AF545622",
-      "name": "Xion Testnet",
-      "display": "XION",
-      "symbol": "XION",
+      "name": "Verona Testnet",
+      "display": "VERONA",
+      "symbol": "VERONA",
       "traces": [
         {
           "type": "ibc",
@@ -6006,6 +6007,41 @@
         }
       ],
       "coingecko_id": "xion-2"
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/6B1B564D336018CBA8FC5DC1B8AE8E32F7A7567D90A3CF69069155A32CD48A6E",
+          "exponent": 0,
+          "aliases": [
+            "uverusd",
+            "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd"
+          ]
+        },
+        {
+          "denom": "verUSD",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/6B1B564D336018CBA8FC5DC1B8AE8E32F7A7567D90A3CF69069155A32CD48A6E",
+      "name": "Verona USD",
+      "display": "verUSD",
+      "symbol": "verUSD",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "xiontestnet2",
+            "base_denom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+            "channel_id": "channel-2"
+          },
+          "chain": {
+            "channel_id": "channel-10231",
+            "path": "transfer/channel-10231/factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd"
+          }
+        }
+      ]
     },
     {
       "denom_units": [

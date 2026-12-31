@@ -576,7 +576,7 @@ Duration: 5 minutes
    - If no price: Check coingecko_id exists
 
 2. Trading Check:
-   - Go to https://app.osmosis.zone/swap
+   - Go to https://app.osmosis.zone/
    - Search for asset
    - Verify asset appears in search results
    - Verify route found (can swap to/from OSMO or USDC)
